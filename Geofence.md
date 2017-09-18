@@ -13,4 +13,5 @@ The implemented class is heavily based on the method inside_polygon() which impl
 * Instantiate an object
 * Set the fence (and eventual obstacles)
 * Test point or edge using point_legal or edge_legal
+
 Make sure to use the point and obstacles data structures as seen in geofence.h.
