@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Toradex Colibri VF61**
+
 # Toradex Colibri VF61
 
  ### Install dependencies
@@ -41,3 +43,7 @@ Follow the the [instructions](http://developer.toradex.com/knowledge-base/flashi
 
 ### Using the OS
 The default the user-name is `root` and one can log-in without a password with admin privileges
+
+### Install Debian and ROS on VF61
+
+Based on the references [on this](https://www.toradex.com/community/questions/2885/how-can-i-install-debian-on-colibri-vf61.html) and [this](https://www.toradex.com/community/questions/2311/could-ros-robot-operating-system-run-on-toradex-ar.html) forum posts an attempt was made to install [Debian armel](https://www.debian.org/ports/arm/) on the system, unfortunately without much success(18-09-2017).
