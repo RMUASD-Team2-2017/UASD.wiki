@@ -8,3 +8,8 @@ The geofence is based on a simple principle of crossing lines (rays) as explaine
 
 # Implementation
 The implemented class is heavily based on the method inside_polygon() which implements the functionality described in https://wrf.ecse.rpi.edu//Research/Short_Notes/pnpoly.html translated to c++ to check whether a **position is inside** the geofence. **Obstacles** are tested in the same manner while just negating the result of inside_polygon(). Obstacles further have a height which a 3D position must be above to be clear of the obstacle, if it should inside the planar part of the obstacle. The class also implements a method to **test the inclusion of an edge** between two positions with a defined step size to support path planning.
+
+# Use
+* Instantiate an object
+* Set the fence (and eventual obstacles)
+* Test point or edge using point_legal or edge_legal
