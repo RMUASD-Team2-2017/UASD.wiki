@@ -3,7 +3,5 @@ UASD Wiki
 
 - [[Home]]
 - [[Weather Data]]
-
-
-* [[Toradex Colibri VF61]]
-* [[GPIOs]]
+- [[Toradex Colibri VF61]]
+- [[GPIOs]]
