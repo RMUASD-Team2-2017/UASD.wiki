@@ -4,6 +4,9 @@ _NOTE: The geofence is implemented as a class that may or may not use ROS. It cu
 * The geofence uses 2D polygons that are extended to 3D using a height parameter.
 * A point on the edge of a polygon may either appear inside or outside. The behaviour on the edge is not persistent.
 
+# Dependencies
+The geofence requires GeographicLib which may be downloaded from https://sourceforge.net/projects/geographiclib/files/distrib/GeographicLib-1.48.tar.gz/download. An installation guide is available here: https://geographiclib.sourceforge.io/html/install.html. Make sure to use the cmake instructions. Stick to the defaults without installing the additional stuff.
+
 # Idea
 The geofence is based on a simple principle of crossing lines (rays) as explained by http://geomalgorithms.com/a03-_inclusion.html who refers to it as the crossing number. The code is inspired by https://wrf.ecse.rpi.edu//Research/Short_Notes/pnpoly.html. The idea is to construct all possible rays emerging from a point. A ray emerging from any point will eventually end outside the polygon whether the point is in or outside the polygon. The inclusion in a polygon may then be decided by simply counting the number of intersections between all rays, emerging from a point, and the edges of the polygon. An odd number of intersections is equivalent to the point being inside the polygon, while an even number means that the point is outside the polygon. See: http://geomalgorithms.com/cn1.gif
 # Implementation
