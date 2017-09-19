@@ -44,6 +44,6 @@ Always remember to include the relevant message and service messages. Remember t
     #include "gcs/waypoint.h"
     #include "gcs/path.h"
 ```
-** Publishing to topics **
+**Publishing to topics**
 
-** Providing a service **
+**Providing a service**
