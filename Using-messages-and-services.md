@@ -45,5 +45,29 @@ Always remember to include the relevant message and service messages. Remember t
     #include "gcs/path.h"
 ```
 **Publishing to topics**
-
+```
+    ros::Publisher pathPublisher; // In a class: Put this in .h
+    pathPublisher = nh.advertise<gcs::path>("/path_planner/path",1); // In a class: Put this in the constructor
+```
 **Providing a service**
+```
+    ros::ServiceServer planPathService; // In a class: Put this in .h
+    bool callbackPlanPathService(gcs::planPath::Request &req, gcs::planPath::Response &res); // In a class: Put this in the constructor
+
+    // The callback is called whenever the service is called from another node, e.g.:
+    bool PATH_PLANNER_CLASS::callbackPlanPathService(gcs::planPath::Request &req, gcs::planPath::Response &res)
+    {
+	if(isPlanning)
+	{
+		res.result = 1; // Access the result
+	}
+	else
+	{
+		origin = req.origin; // Access the request
+		goal = req.goal;
+		isPlanning = true;
+		res.result = 0;
+	}
+    }
+    
+```
