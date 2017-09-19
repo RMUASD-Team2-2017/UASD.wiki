@@ -8,21 +8,21 @@ To use messages and services a few steps must be performed
 
 **Package CMakeLists.txt**
 * Add message_generation as a dependency in find_package()
-* For messages: Uncomment add_message_files and add the messages, e.g.:
+* For messages: Uncomment add_message_files and add the messages, e.g.:  
     add_message_files(  
       FILES  
       path.msg  
       waypoint.msg  
     )  
-* For services: Uncomment add_service_files and add the services, e.g.:
+* For services: Uncomment add_service_files and add the services, e.g.:  
     add_service_files(  
       FILES  
       planPath.srv  
     )  
-* Generate the messages and services by uncommenting generate_messages. Also remember to add dependencies (other packages) e.g.:
+* Generate the messages and services by uncommenting generate_messages. Also remember to add dependencies (other packages) e.g.:  
     generate_messages(  
       DEPENDENCIES  
       std_msgs  
     )  
-* Add message dependency to executables (the nodes), e.g.
+* Add message dependency to executables (the nodes), e.g.:  
     add_dependencies(path_planner_node ${${PROJECT_NAME}_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS} gcs_generate_messages_cpp)  
