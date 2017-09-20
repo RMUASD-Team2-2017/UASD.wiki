@@ -17,7 +17,7 @@ The node provides a number of services that may be accessed using /drone_communi
 # How it works
 The uploadMission service 
 * clears eventual onboard mission waypoints
-* disables datalink loss failsafe, as it prevents mission operation in simulation
+* disables datalink loss failsafe (by setting parameter NAV_DLL_ACT value to 0), as it prevents mission operation in simulation
 * sets the mode to AUTO-MISSION
 * uploads the waypoints
 
