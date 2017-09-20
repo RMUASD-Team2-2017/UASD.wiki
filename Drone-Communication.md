@@ -26,3 +26,6 @@ The arm service arms the drone which immediately starts a mission if in mission 
 
 # Todo
 * Implement functionality to stop/pause an ongoing mission: Might simply be to change mode
+
+# Pixhawk Parameters
+In case other parameters need to be changed a fill list is found here: https://dev.px4.io/en/advanced/parameter_reference.html
