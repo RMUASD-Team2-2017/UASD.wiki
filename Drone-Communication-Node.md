@@ -25,4 +25,4 @@ The arm service arms the drone which immediately starts a mission if in mission 
 
 
 # Todo
-* Implement functionality to stop/pause an ongoing mission: Might simple be to change
+* Implement functionality to stop/pause an ongoing mission: Might simply be to change mode
