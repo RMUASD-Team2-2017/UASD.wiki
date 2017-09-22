@@ -42,7 +42,7 @@ Description: Updates the state of the specified UAV
 
 POST variables:
 * **drone_id**: Latitude (decimal degrees)
-* **state**: New UAV state (see [[database wiki|Database]])
+* **state**: New UAV state (see [[database wiki|Database]] for UAV states)
 * **GPS_timestamp**: GPS timestamp
 * **loc_accuracy**: Location accuracy
 * **altitude**: Altitude
