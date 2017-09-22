@@ -63,7 +63,7 @@ The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
 
 # Set UAV target location
-URL: https://www.techgen.dk/AED/set_drone_current_position.php
+URL: https://www.techgen.dk/AED/set_drone_target_position.php
 
 Type: POST request
 
