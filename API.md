@@ -2,7 +2,9 @@ An API has developed for accessing and updating the contents of the database.
 
 # Add smartphone request
 URL: https://www.techgen.dk/AED/add_smartphone_request.php
+
 Type: POST request
+
 POST variables:
 * **lat**: Latitude (decimal degrees)
 * **lng**: Longitude (decimal degrees)
