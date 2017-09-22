@@ -34,7 +34,7 @@ The following will be returned:
 * **array**: JSON encoded array; if no UAV is specified it returns all the UAVs and if a drone is specified it returns the specific UAV. If the requested UAV does not exists 0 will be returned.
 
 # Set UAV from pre-flight check
-URL: https://www.techgen.dk/AED/set_drone_comment.php
+URL: https://www.techgen.dk/AED/set_drone_preflight.php
 
 Type: POST request
 
