@@ -37,7 +37,8 @@ The table has the following structure:
 1. **int_id**: Internal database ID (primary, auto increment)
 2. **drone_id**: ID of the assigned drone, full correlation with **AED_drone_list**->**id**
 3. **request_id**: Request ID, full correlation with **AED_smartphone_requests**->**id**
-4. **completed**: Request status; 0 = request received or in progress, 1 = request completed
+4. **time**: GMT timestamp (format: yyyyMMddHHmm)
+4. **completed**: Request status; 0 = request received or in progress, date (format: yyyyMMddHHmm) = request completed
 5. **eta**: Estimated Time of Arrival to target location
 
 # AED_smartphone_requests
@@ -46,7 +47,7 @@ The table has the following structure:
 1. **int_id**:  Internal database ID (primary, auto increment)
 2. **id**: Unique ID of the requester, does not change. The ID is constructed as a MD5 hash of the GPS timestamp (of the first received position from the requester), the requester IP, and the user agent (browser information).
 3. **loc_lat**: Latitude of request (decimal degrees)
-4. **loc_lng**: Longitude of request
+4. **loc_lng**: Longitude of request (decimal degrees)
 5. **req_time**: GMT timestamp (format: yyyyMMddHHmm)
 6. **timestamp**: GPS timestamp of request
 7. **loc_accuracy**: Location accuracy
