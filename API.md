@@ -13,6 +13,7 @@ POST variables:
 * **altitude**: Altitude
 * **altitude_accuracy**: Altitude accuracy
 * **first_GPS_timestamp**: First GPS timestamp; used for generating the unique request ID
+
 The following will be returned (primarily to be used on the requesters webpage):
 * **ETA**: The Estimated Time of Arrival for the AED UAV
 * **AED_status**: The status of the AED; either 'dispatching' or 'dispatched'
