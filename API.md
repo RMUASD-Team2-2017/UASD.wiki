@@ -20,7 +20,7 @@ The following will be returned (primarily to be used on the requesters webpage):
 * **ETA**: The Estimated Time of Arrival for the AED UAV
 * **AED_status**: The status of the AED; either 'dispatching' or 'dispatched'
 
-# Get drone data
+# Get UAV data
 URL: https://www.techgen.dk/AED/get_drone_data.php
 
 Type: POST request
@@ -33,4 +33,21 @@ POST variables:
 The following will be returned:
 * **array**: JSON encoded array; if no UAV is specified it returns all the UAVs and if a drone is specified it returns the specific UAV. If the requested UAV does not exists 0 will be returned.
 
+# Set UAV state
+URL: https://www.techgen.dk/AED/set_drone_state.php
 
+Type: POST request
+
+Description: Updates the state of the specified UAV
+
+POST variables:
+* **drone_id**: Latitude (decimal degrees)
+* **state**: New UAV state (see [[database wiki|Database]])
+* **GPS_timestamp**: GPS timestamp
+* **loc_accuracy**: Location accuracy
+* **altitude**: Altitude
+* **altitude_accuracy**: Altitude accuracy
+* **first_GPS_timestamp**: First GPS timestamp; used for generating the unique request ID
+
+The following will be returned:
+* **status**: The status of the operation; 0 = no changes, 1 = database changed
