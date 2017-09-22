@@ -1,4 +1,3 @@
-# Database
 The database is the external interface for both the Ground Control Station (GCS) and FALCK. This means that the GCS does not communicate directly with FALCK. Instead the shared data is stored in the database making it available for both entities. 
 
 _The database server runs MariaDB._
