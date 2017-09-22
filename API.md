@@ -61,3 +61,18 @@ POST variables:
 
 The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
+
+# Set UAV target location
+URL: https://www.techgen.dk/AED/set_drone_current_position.php
+
+Type: POST request
+
+Description: Updates the target location of the specified UAV
+
+POST variables:
+* **drone_id**: Latitude (decimal degrees)
+* **lat**: Target latitude of the UAV (decimal degrees)
+* **lng**: Target longitude of the UAV (decimal degrees)
+
+The following will be returned:
+* **status**: The status of the operation; 0 = no changes, 1 = database changed
