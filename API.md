@@ -43,11 +43,21 @@ Description: Updates the state of the specified UAV
 POST variables:
 * **drone_id**: Latitude (decimal degrees)
 * **state**: New UAV state (see [[database wiki|Database]] for UAV states)
-* **GPS_timestamp**: GPS timestamp
-* **loc_accuracy**: Location accuracy
-* **altitude**: Altitude
-* **altitude_accuracy**: Altitude accuracy
-* **first_GPS_timestamp**: First GPS timestamp; used for generating the unique request ID
+
+The following will be returned:
+* **status**: The status of the operation; 0 = no changes, 1 = database changed
+
+# Set UAV current location
+URL: https://www.techgen.dk/AED/set_drone_current_position.php
+
+Type: POST request
+
+Description: Updates the current location of the specified UAV
+
+POST variables:
+* **drone_id**: Latitude (decimal degrees)
+* **lat**: New/Current latitude of the UAV (decimal degrees)
+* **lng**: New/Current longitude of the UAV (decimal degrees)
 
 The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
