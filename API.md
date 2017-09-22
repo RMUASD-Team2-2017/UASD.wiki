@@ -33,6 +33,25 @@ POST variables:
 The following will be returned:
 * **array**: JSON encoded array; if no UAV is specified it returns all the UAVs and if a drone is specified it returns the specific UAV. If the requested UAV does not exists 0 will be returned.
 
+# Set UAV from pre-flight check
+URL: https://www.techgen.dk/AED/set_drone_comment.php
+
+Type: POST request
+
+Description: Updates the relevant field from the pre-flight check of the specified UAV
+
+POST variables:
+* **drone_id**: ID of an UAV in the system
+* **cur_lat**: New/Current latitude of the UAV (decimal degrees)
+* **cur_lng**: New/Current longitude of the UAV (decimal degrees)
+* **target_lat**: Target latitude of the UAV (decimal degrees)
+* **target_lng**: Target longitude of the UAV (decimal degrees)
+* **path**: New path for the UAV; clear by posting path = ''
+* **weather**: New weather information for the UAV; clear by posting path = ''
+
+The following will be returned:
+* **status**: The status of the operation; 0 = no changes, 1 = database changed
+
 # Set UAV state
 URL: https://www.techgen.dk/AED/set_drone_state.php
 
@@ -41,7 +60,7 @@ Type: POST request
 Description: Updates the state of the specified UAV
 
 POST variables:
-* **drone_id**: Latitude (decimal degrees)
+* **drone_id**: ID of an UAV in the system
 * **state**: New UAV state (see [[database wiki|Database]] for UAV states)
 
 The following will be returned:
@@ -55,7 +74,7 @@ Type: POST request
 Description: Updates the current location of the specified UAV
 
 POST variables:
-* **drone_id**: Latitude (decimal degrees)
+* **drone_id**: ID of an UAV in the system
 * **lat**: New/Current latitude of the UAV (decimal degrees)
 * **lng**: New/Current longitude of the UAV (decimal degrees)
 
@@ -70,7 +89,7 @@ Type: POST request
 Description: Updates the target location of the specified UAV
 
 POST variables:
-* **drone_id**: Latitude (decimal degrees)
+* **drone_id**: ID of an UAV in the system
 * **lat**: Target latitude of the UAV (decimal degrees)
 * **lng**: Target longitude of the UAV (decimal degrees)
 
@@ -85,7 +104,7 @@ Type: POST request
 Description: Updates the path of the specified UAV
 
 POST variables:
-* **drone_id**: Latitude (decimal degrees)
+* **drone_id**: ID of an UAV in the system
 * **path**: New path for the UAV; clear by posting path = ''
 
 The following will be returned:
@@ -99,7 +118,7 @@ Type: POST request
 Description: Updates the weather of the specified UAV
 
 POST variables:
-* **drone_id**: Latitude (decimal degrees)
+* **drone_id**: ID of an UAV in the system
 * **weather**: New weather information for the UAV; clear by posting path = ''
 
 The following will be returned:
@@ -113,7 +132,7 @@ Type: POST request
 Description: Updates the comment of the specified UAV
 
 POST variables:
-* **drone_id**: Latitude (decimal degrees)
+* **drone_id**: ID of an UAV in the system
 * **comment**: New comment for the UAV; clear by posting path = ''
 
 The following will be returned:
