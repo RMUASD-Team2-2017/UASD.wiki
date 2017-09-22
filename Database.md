@@ -30,3 +30,13 @@ The table has the following structure:
 17. **extra3**: Extra Information 3
 18. **extra4**: Extra Information 4
 19. **extra5**: Extra Information 5
+
+# AED_requests
+The 'AED_requests' table contains an overview of all the received requests. The purpose of the table is therefore to track the status of a request along with paring drones to requests.
+The table has the following structure:
+1. **int_id**: Internal database ID (primary, auto increment)
+2. **drone_id**: ID of the assigned drone, full correlation with **AED_drone_list**->**id**
+3. **request_id**: Request ID
+4. **completed**:
+5. **eta**: 
+
