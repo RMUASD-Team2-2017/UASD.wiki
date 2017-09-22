@@ -90,3 +90,17 @@ POST variables:
 
 The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
+
+# Set UAV weather
+URL: https://www.techgen.dk/AED/set_drone_weather.php
+
+Type: POST request
+
+Description: Updates the weather of the specified UAV
+
+POST variables:
+* **drone_id**: Latitude (decimal degrees)
+* **weather**: New weather information for the UAV; clear by posting path = ''
+
+The following will be returned:
+* **status**: The status of the operation; 0 = no changes, 1 = database changed
