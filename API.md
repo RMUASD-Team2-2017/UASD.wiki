@@ -76,3 +76,17 @@ POST variables:
 
 The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
+
+# Set UAV path
+URL: https://www.techgen.dk/AED/set_drone_path.php
+
+Type: POST request
+
+Description: Updates the path of the specified UAV
+
+POST variables:
+* **drone_id**: Latitude (decimal degrees)
+* **path**: New path for the UAV; clear by posting path = ''
+
+The following will be returned:
+* **status**: The status of the operation; 0 = no changes, 1 = database changed
