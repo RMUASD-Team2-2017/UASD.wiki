@@ -30,7 +30,7 @@ Description: Get the UAV information list or a the specific information is a UAV
 POST variables:
 * **drone_id**: ID of an UAV in the system
 
-The following will be returned (primarily to be used on the requesters webpage):
+The following will be returned:
 * **array**: JSON encoded array; if no UAV is specified it returns all the UAVs and if a drone is specified it returns the specific UAV. If the requested UAV does not exists 0 will be returned.
 
 
