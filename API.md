@@ -147,7 +147,7 @@ Type: POST request
 Description: Updates the completed state of the specified UAV; automatically sets the time and date for the completion.
 
 POST variables:
-* **drone_id**: ID of an UAV in the system
+* **request_id**: ID of a request in the system
 * **completed**: (_optional_) Set completed status; 0 = not completed, 1 = completed
 
 The following will be returned:
