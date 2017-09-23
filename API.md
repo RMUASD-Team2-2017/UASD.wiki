@@ -44,7 +44,7 @@ POST variables:
 * **show_uncompleted**: (_optional_) Set this to show only uncompleted requests.
 
 The following will be returned:
-* **array**: JSON encoded array; if show_uncompleted is not set it returns all the requests. If there are no requests 0 will be returned.
+* **array**: JSON encoded array ordered by ID desc; if show_uncompleted is not set it returns all the requests. If there are no requests 0 will be returned.
 
 # Set UAV from pre-flight check
 URL: https://www.techgen.dk/AED/set_drone_preflight.php
