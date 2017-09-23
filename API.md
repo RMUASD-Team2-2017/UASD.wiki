@@ -46,6 +46,19 @@ POST variables:
 The following will be returned:
 * **array**: JSON encoded array ordered by ID desc; if show_uncompleted is not set it returns all the requests. If there are no requests 0 will be returned.
 
+# Get specific requests
+URL: https://www.techgen.dk/AED/get_specific_requests.php
+
+Type: POST request
+
+Description: Get the AED requests in the system for a single requester.
+
+POST variables:
+* **request_id**: ID of the requester.
+
+The following will be returned:
+* **array**: JSON encoded array; if there are no requests 0 will be returned.
+
 # Set UAV from pre-flight check
 URL: https://www.techgen.dk/AED/set_drone_preflight.php
 
