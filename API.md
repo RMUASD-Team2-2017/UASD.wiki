@@ -138,7 +138,6 @@ POST variables:
 The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
 
-
 # Set request completed
 URL: https://www.techgen.dk/AED/set_request_completed.php
 
@@ -149,6 +148,21 @@ Description: Updates the completed state of the specified request; automatically
 POST variables:
 * **request_id**: ID of a request in the system
 * **completed**: (_optional_) Set completed status; 0 = not completed, 1 = completed
+
+The following will be returned:
+* **status**: The status of the operation; 0 = no changes, 1 = database changed
+
+# Set request drone ID and ETA
+URL: https://www.techgen.dk/AED/set_request_drone_eta.php
+
+Type: POST request
+
+Description: Updates the drone ID and ETA of the specified request.
+
+POST variables:
+* **request_id**: ID of a request in the system
+* **drone_id**: (_optional_) Set assigned drone ID; 0 = no drone assigned
+* **eta**: (_optional_) Set ETA; 0 = no ETA
 
 The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
