@@ -41,7 +41,7 @@ Type: POST request
 Description: Get the AED requests in the system. NOTE: includes simple filtering functionality.
 
 POST variables:
-* ** show_uncompleted**: (_optional_) Set this to show only uncompleted requests.
+* **show_uncompleted**: (_optional_) Set this to show only uncompleted requests.
 
 The following will be returned:
 * **array**: JSON encoded array; if show_uncompleted is not set it returns all the requests. If there are no requests 0 will be returned.
