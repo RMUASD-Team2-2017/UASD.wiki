@@ -139,12 +139,12 @@ The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
 
 
-# Set UAV completed
-URL: https://www.techgen.dk/AED/set_drone_completed.php
+# Set request completed
+URL: https://www.techgen.dk/AED/set_request_completed.php
 
 Type: POST request
 
-Description: Updates the completed state of the specified UAV; automatically sets the time and date for the completion.
+Description: Updates the completed state of the specified request; automatically sets the time and date for the completion.
 
 POST variables:
 * **request_id**: ID of a request in the system
