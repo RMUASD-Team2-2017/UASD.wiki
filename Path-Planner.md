@@ -6,6 +6,6 @@ The generated path is:
 * one waypoint to reach the goal
 * a landing at the goal
 
-*How to use*
+**How to use**
 1. Call the service /path_planner/plan with origin and goal to start planning.
 2. The path is published onto topic /path_planner/path when ready.
