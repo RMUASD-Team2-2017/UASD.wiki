@@ -7,5 +7,5 @@ The generated path is:
 * a landing at the goal
 
 **How to use**
-1. Call the service /path_planner/plan with origin and goal to start planning.
+1. Call the service /path_planner/plan with origin and goal to start planning. Responds 1 (error) if another planning is in progress. Responds 0 (success) if a new planning is started.
 2. The path is published onto topic /path_planner/path when ready.
