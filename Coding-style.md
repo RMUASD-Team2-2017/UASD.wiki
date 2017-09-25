@@ -4,10 +4,10 @@ UPPERCASE_AND_UNDERSCORES
 
 **Attributes**
 
-Underscore!
-write_attributes_like_this()
+Underscore:
+write_attributes_like_this
 
 **Methods**
 
-Camel case!
+Camel case:
 writeMethodsLikeThis()
