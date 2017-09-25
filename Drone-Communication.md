@@ -11,7 +11,7 @@ The node provides a number of services that may be accessed using /drone_communi
 * land: Lands at current location
 
 # Usage
-1. Call the service /drone_communication/uploadMission with a list of waypoints of type gcs/waypoint.h. The waypoints has an lat, lon, alt, and type field. The type field may have values 0 (takeoff), 1 (waypoint), and 2 (land).
+1. Call the service /drone_communication/uploadMission with a list of waypoints of type gcs/waypoint.h. The waypoints has a lat, lon, alt, and type field. The type field may have values 0 (takeoff), 1 (waypoint), and 2 (land).
 2. Call /drone_communication/arm to start the mission.
 
 # How it works
