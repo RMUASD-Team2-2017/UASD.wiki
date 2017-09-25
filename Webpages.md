@@ -10,5 +10,5 @@ This webpage shows selection information for all the UAVs in the system.
 # [AED Requests](https://www.techgen.dk/AED/show_requests.php)
 This webpage shows the received AED requests in a color coded table.
 
-# [AED Requests](https://www.techgen.dk/AED/show_request.php)
+# [AED Request](https://www.techgen.dk/AED/show_request.php)
 This webpage shows all the position information for a single request id. The request id is passed on using a GET request with the label 'id'; ex. https://www.techgen.dk/AED/show_request.php?id=REQUESTID where REQUESTID is the request id.
