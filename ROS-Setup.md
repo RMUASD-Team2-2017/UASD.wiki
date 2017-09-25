@@ -21,6 +21,8 @@ git clone https://github.com/mavlink/mavros.git && cd mavros
 git checkout 224ef421df6029bd81419fc915ccdb5c607648cb && cd ..
 ```
 
+- Follow Geofence->­Dependencies in order to install GeographicLib
+
 - Build the GCS ROS package(named gcs):
 ```
 cd .. && catkin_make
