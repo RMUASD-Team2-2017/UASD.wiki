@@ -8,10 +8,21 @@
 cd <repo-path>/ && git clone https://github.com/RMUASD-Team2-2017/UASD.git
 ```
 
-- To build the GCS ROS package(named gcs), navigate to a catkin workspace and create a symbolic link before running catkin_make:
+- Navigate to the catkin workspace and create a symbolic link:
 
 ```
 cd <path-to>/catkin_ws/src && ln -s <repo-path>/UASD/GCS <linkname>
+```
+
+- Clone mavros and branch to version 0.18.7 (224ef421df6029bd81419fc915ccdb5c607648cb):
+
+```
+git clone https://github.com/mavlink/mavros.git && cd mavros
+git checkout 224ef421df6029bd81419fc915ccdb5c607648cb && cd ..
+```
+
+- Build the GCS ROS package(named gcs):
+```
 cd .. && catkin_make
 ```
 
