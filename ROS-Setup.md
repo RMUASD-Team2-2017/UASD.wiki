@@ -8,7 +8,12 @@
     - If you don't have pip for python package installations, run ```sudo easy_install pip```
     - To install xmltodict, run ```pip install xmltodict```
     - To give execute permission to all python scripts, run ```cd <repo-path>/GCS/src && chmod -R +x *.py```
-1. The geofence requires GeographicLib which may be downloaded [here](https://sourceforge.net/projects/geographiclib/files/distrib/GeographicLib-1.48.tar.gz/download). An installation guide is available [here](https://geographiclib.sourceforge.io/html/install.html). Make sure to use the cmake instructions. Stick to the defaults without installing the additional stuff.
+1. The geofence requires GeographicLib.
+    - The library may be downloaded [here](https://sourceforge.net/projects/geographiclib/files/distrib/GeographicLib-1.48.tar.gz/download). 
+    - An installation guide is available [here](https://geographiclib.sourceforge.io/html/install.html). Make sure to use the cmake instructions. Stick to the defaults without installing the additional stuff.
+1. The ROS Network requires MAVROS 0.18.7.
+    - Clone the MAVROS directory by running ```cd <path-to>/catkin_ws/src && git clone https://github.com/mavlink/mavros.git```
+    - Checkout to branch 0.18.7 by running ```cd mavros && git checkout 224ef421df6029bd81419fc915ccdb5c607648cb```
 
 #### Setup
 
@@ -23,15 +28,6 @@ cd <repo-path>/ && git clone https://github.com/RMUASD-Team2-2017/UASD.git
 ```
 cd <path-to>/catkin_ws/src && ln -s <repo-path>/UASD/GCS <linkname>
 ```
-
-- Clone mavros and branch to version 0.18.7 (224ef421df6029bd81419fc915ccdb5c607648cb):
-
-```
-git clone https://github.com/mavlink/mavros.git && cd mavros
-git checkout 224ef421df6029bd81419fc915ccdb5c607648cb && cd ..
-```
-
-- Follow Geofence->­Dependencies in order to install GeographicLib
 
 - Build the GCS ROS package(named gcs):
 ```
