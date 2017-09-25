@@ -1,6 +1,16 @@
 ## How to Build the ROS Packages
 
-###### Bjarki Sigurðsson 13.09.2017 (Updated 18.09.2017 by BS)
+###### Updated 25.09.17 by Bjarki
+
+#### Dependencies
+
+1. The pre-flight node uses a weather data API which depends on the xmltodict python package. Running the node also requires that relevant Python scripts have execute permission.
+    - If you don't have pip for python package installations, run ```sudo easy_install pip```
+    - To install xmltodict, run ```pip install xmltodict```
+    - To give execute permission to all python scripts, run ```cd <repo-path>/GCS/src && chmod -R +x *.py```
+1. The geofence requires GeographicLib which may be downloaded [here](https://sourceforge.net/projects/geographiclib/files/distrib/GeographicLib-1.48.tar.gz/download). An installation guide is available [here](https://geographiclib.sourceforge.io/html/install.html). Make sure to use the cmake instructions. Stick to the defaults without installing the additional stuff.
+
+#### Setup
 
 - Clone this repository into a local directory of your choice:
 
