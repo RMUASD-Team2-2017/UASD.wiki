@@ -11,7 +11,7 @@
 1. The geofence requires GeographicLib.
     - The library may be downloaded [here](https://sourceforge.net/projects/geographiclib/files/distrib/GeographicLib-1.48.tar.gz/download). 
     - An installation guide is available [here](https://geographiclib.sourceforge.io/html/install.html). Make sure to use the cmake instructions. Stick to the defaults without installing the additional stuff.
-1. The ROS Network requires MAVROS 0.18.7.
+1. The ROS network requires MAVROS 0.18.7.
     - Clone the MAVROS directory by running ```cd <path-to>/catkin_ws/src && git clone https://github.com/mavlink/mavros.git```
     - Checkout to branch 0.18.7 by running ```cd mavros && git checkout 224ef421df6029bd81419fc915ccdb5c607648cb```
 
