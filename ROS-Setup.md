@@ -14,6 +14,7 @@
 1. The ROS network requires MAVROS 0.18.7.
     - Clone the MAVROS directory by running ```cd <path-to>/catkin_ws/src && git clone https://github.com/mavlink/mavros.git```
     - Checkout to branch 0.18.7 by running ```cd mavros && git checkout 224ef421df6029bd81419fc915ccdb5c607648cb```
+    - Note that ros-kinetic-mavlink should be version 2017.8.8-0xenial-20170807-233439-0800 NOT 2017.9.9-0xenial-20170909-081035-0800 
 
 #### Setup
 
