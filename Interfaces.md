@@ -13,6 +13,8 @@ Refer to [LambDrive](https://www.lambdrive.com/depot/Robotics/Controller/Pixhawk
 | 3DR    | GND | CTS | 5V  | RX  | TX  | RTS |
 
 ## Wiring
+3DR signal order adapted to the PX4 signal order.
+
 _crossed RX and TX_
 
 | PX4 | S1  | S2  | S3  | S4  | S5  | S6  |
