@@ -1,6 +1,8 @@
 # Current state
 A simple basic node has been setup. The node is basically a wrapper for the mavros node and is also intented to wrap the future GSM node.
 
+The maximal distance between waypoints is 900m. This must be handled externally (by the path planner).
+
 # Functionality
 The node provides a number of services that may be accessed using /drone_communication/:
 * uploadMission: Uploads a series of waypoints
@@ -23,6 +25,12 @@ The uploadMission service
 
 The arm service arms the drone which immediately starts a mission if in mission mode or another behavior based on the mode.
 
+# Improvement attempt
+The mavros seems to be rather unstable, as it returns success on service calls even when they are not successfull. An attempt to improve the drone_communication node uses a state machine. To use this of the functionality described above:
+1. Change the callback in mission_upload_service_client from missionUploadServiceCallback to missionUploadServiceCallback2.
+2. Uncomment dc.control() in main
+3. In gcs_control_node deploy state machine case: Uncomment start_msg and comment out arm_msg.
+4. Build and run the system as usual by initiation a mission using the webinterface/request_deploy topic.  
 
 # Todo
 * Implement functionality to stop/pause an ongoing mission: Might simply be to change mode
