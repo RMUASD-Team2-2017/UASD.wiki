@@ -8,6 +8,7 @@
 
 ## Wiring
 _ crossed RX and TX _
+
 | PX4 | S1  | S2  | S3  | S4  | S5  | S6  |
 | --- | ----| --- | ----| --- | ----| --- |
 | 3DR | S3  | S5  | S4  | S2  | S6  | S1  |
