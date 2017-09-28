@@ -7,7 +7,7 @@
 | 3DR    | GND | CTS | 5V  | RX  | TX  | RTS |
 
 ## Wiring
-_ crossed RX and TX _
+_crossed RX and TX_
 
 | PX4 | S1  | S2  | S3  | S4  | S5  | S6  |
 | --- | ----| --- | ----| --- | ----| --- |
