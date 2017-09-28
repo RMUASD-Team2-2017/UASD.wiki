@@ -4,6 +4,8 @@ The PX4 uses a 6 pin JST GH connector whereas the 3DR telemetry port uses a 6 pi
 
 The PX4 also comes with a 6 pin JST GH to 6 pin Hirose DF13 (not the same as 6 pin Molex Picoblade even though they look similar).
 
+Refer to [LambDrive](https://www.lambdrive.com/depot/Robotics/Controller/PixhawkFamily/Connector/index.html) for connectors.
+
 ## Connections
 | Device | S1  | S2  | S3  | S4  | S5  | S6  |
 | ------ | ----| --- | ----| --- | ----| --- |
