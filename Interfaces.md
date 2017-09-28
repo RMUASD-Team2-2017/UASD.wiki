@@ -1,7 +1,8 @@
 # Telemetry; 3DR to PX4
 
 The PX4 uses a 6 pin JST GH connector whereas the 3DR telemetry port uses a 6 pin Molex Picoblade connector.
-The PX4 also comes with a 6 pin JST GH to 6 pin Hirose DF13 (not the same as 6 pin Molex Picoblade even though they look similar)
+
+The PX4 also comes with a 6 pin JST GH to 6 pin Hirose DF13 (not the same as 6 pin Molex Picoblade even though they look similar).
 
 ## Connections
 | Device | S1  | S2  | S3  | S4  | S5  | S6  |
