@@ -21,11 +21,11 @@ The following will be returned (primarily to be used on the requesters webpage):
 * **AED_status**: The status of the AED; either 'dispatching' or 'dispatched'
 
 # Get UAV data
-URL: https://www.techgen.dk/AED/get_drone_data.php
+URL: https://www.techgen.dk/AED/admin/get_drone_data.php
 
 Type: POST request
 
-Description: Get the UAV information list or a the specific information is a UAV is specified using the POST variable 'drone_id'.
+Description: Get the UAV information list or the specific information is a UAV is specified using the POST variable 'drone_id'.
 
 POST variables:
 * **drone_id**: ID of an UAV in the system
@@ -34,7 +34,7 @@ The following will be returned:
 * **array**: JSON encoded array; if no UAV is specified it returns all the UAVs and if a drone is specified it returns the specific UAV. If the requested UAV does not exists 0 will be returned.
 
 # Get requests
-URL: https://www.techgen.dk/AED/get_requests.php
+URL: https://www.techgen.dk/AED/admin/get_requests.php
 
 Type: POST request
 
@@ -47,7 +47,7 @@ The following will be returned:
 * **array**: JSON encoded array ordered by ID desc; if show_uncompleted is not set it returns all the requests. If there are no requests 0 will be returned.
 
 # Get specific requests
-URL: https://www.techgen.dk/AED/get_specific_requests.php
+URL: https://www.techgen.dk/AED/admin/get_specific_requests.php
 
 Type: POST request
 
@@ -60,7 +60,7 @@ The following will be returned:
 * **array**: JSON encoded array; if there are no requests 0 will be returned.
 
 # Set UAV from pre-flight check
-URL: https://www.techgen.dk/AED/set_drone_preflight.php
+URL: https://www.techgen.dk/AED/admin/set_drone_preflight.php
 
 Type: POST request
 
@@ -79,7 +79,7 @@ The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
 
 # Set UAV state
-URL: https://www.techgen.dk/AED/set_drone_state.php
+URL: https://www.techgen.dk/AED/admin/set_drone_state.php
 
 Type: POST request
 
@@ -93,7 +93,7 @@ The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
 
 # Set UAV current location
-URL: https://www.techgen.dk/AED/set_drone_current_position.php
+URL: https://www.techgen.dk/AED/admin/set_drone_current_position.php
 
 Type: POST request
 
@@ -108,7 +108,7 @@ The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
 
 # Set UAV target location
-URL: https://www.techgen.dk/AED/set_drone_target_position.php
+URL: https://www.techgen.dk/AED/admin/set_drone_target_position.php
 
 Type: POST request
 
@@ -123,7 +123,7 @@ The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
 
 # Set UAV path
-URL: https://www.techgen.dk/AED/set_drone_path.php
+URL: https://www.techgen.dk/AED/admin/set_drone_path.php
 
 Type: POST request
 
@@ -137,7 +137,7 @@ The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
 
 # Set UAV weather
-URL: https://www.techgen.dk/AED/set_drone_weather.php
+URL: https://www.techgen.dk/AED/admin/set_drone_weather.php
 
 Type: POST request
 
@@ -151,7 +151,7 @@ The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
 
 # Set UAV comment
-URL: https://www.techgen.dk/AED/set_drone_comment.php
+URL: https://www.techgen.dk/AED/admin/set_drone_comment.php
 
 Type: POST request
 
@@ -165,7 +165,7 @@ The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
 
 # Set request completed
-URL: https://www.techgen.dk/AED/set_request_completed.php
+URL: https://www.techgen.dk/AED/admin/set_request_completed.php
 
 Type: POST request
 
@@ -179,7 +179,7 @@ The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
 
 # Set request drone ID and ETA
-URL: https://www.techgen.dk/AED/set_request_drone_eta.php
+URL: https://www.techgen.dk/AED/admin/set_request_drone_eta.php
 
 Type: POST request
 
