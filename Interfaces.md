@@ -20,3 +20,6 @@ _crossed RX and TX_
 | PX4 | S1  | S2  | S3  | S4  | S5  | S6  |
 | --- | ----| --- | ----| --- | ----| --- |
 | 3DR | S3  | S4  | S5  | S2  | S6  | S1  |
+
+## Drivers
+[SILICON LABS](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers)
