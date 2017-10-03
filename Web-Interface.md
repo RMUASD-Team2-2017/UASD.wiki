@@ -13,7 +13,7 @@ web_interface.py uses the requests library as a REST-client to access the databa
 * set mission completed
 
 The functionality is exposed to the gcs system as topics from web_interface_node.py as described in the table below:
-* Deploy requests are pulled at a rate of 1 Hz at the get_requests_url. Whenever a requests is received, the position is pulled from get_specific_request_single_url and published onto the topic /web_interface/deploy_request. 
+* Deploy requests are pulled at a rate of 1 Hz at the get_requests_url. Whenever a requests is received, the position is pulled from get_specific_request_single_url and published onto the topic **/web_interface/deploy_request**. 
 
 # Dependencies
 Install requests for python:
