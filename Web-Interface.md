@@ -18,7 +18,9 @@ Deploy requests are pulled at a rate of 1 Hz at the get_requests_url. Whenever a
 
 ## Set preflight data (Subscription)
 Pre flight data is any information which may be relevant when a mission is initialized.
+
 Pre flight data is set using the topic **/web_interface/listen/set_preflight_data**.
+
 The message is of type setPreflightData.msg which includes:
 * **waypoint** cur_position:  The current position (at the gcs)
 * **waypoint** target_position: Position of the request
