@@ -37,7 +37,14 @@ The message type is sensor_msgs/NavSatFix which includes several fields. In this
 * float64 latitude
 * float64 longitude
 
+## Set drone id and eta
+This service is used to set the drone assigned for a mission and its expected time of arrival (eta).
+This functionality is only available locally in the web_interface.py class as a function which takes a drone_id and an estimated time of arrival as parameters.
 
+## Set mission completed
+This is used to signal to the database that the drone has arrived at the target destination and thus completed its mission.
+Mission completed is set using the topic web_interface/listen/mission_done.
+The message type is std_msgs/Bool where the value is currently unused.
 
 # Dependencies
 Install requests for python:
