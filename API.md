@@ -60,7 +60,7 @@ The following will be returned:
 * **array**: JSON encoded array; if there are no requests 0 will be returned.
 
 # Get specific request single
-URL: https://www.techgen.dk/AED/admin/get_specific_request.php
+URL: https://www.techgen.dk/AED/admin/get_specific_request_single.php
 
 Type: POST request
 
