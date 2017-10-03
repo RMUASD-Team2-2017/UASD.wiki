@@ -29,23 +29,30 @@ The message is of type setPreflightData.msg which includes:
 
 ## Set UAV state
 The UAV state refers to the terms adapted from Falck (and expanded to fit the task) to describe the state of an operation as described in the database wiki. Note that the database will reject a wrong state!
+
 UAV state is set using the topic **/web_interface/listen/set_uav_state**.
+
 The message is of type std_msgs/String where one should remember to access the string as msg_name.data.
 
 ## Set current location
 This functionality is used to continuously update the posistion of the drone, to make it visible to the requester.
+
 The location is set by having the set web_interface_node subcribe to topic **/drone_communication/globalPosition** published by the drone_communication node.
+
 The message type is sensor_msgs/NavSatFix which includes several fields. In this case we are only interested in
-* float64 latitude
-* float64 longitude
+* **float64** latitude
+* **float64** longitude
 
 ## Set drone id and eta
 This service is used to set the drone assigned for a mission and its expected time of arrival (eta).
+
 This functionality is only available locally in the web_interface.py class as a function which takes a drone_id and an estimated time of arrival as parameters.
 
 ## Set mission completed
 This is used to signal to the database that the drone has arrived at the target destination and thus completed its mission.
-Mission completed is set using the topic web_interface/listen/mission_done.
+
+Mission completed is set using the topic **web_interface/listen/mission_done**.
+
 The message type is std_msgs/Bool where the value is currently unused.
 
 # Dependencies
