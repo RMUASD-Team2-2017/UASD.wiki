@@ -47,7 +47,7 @@ The following will be returned:
 * **array**: JSON encoded array ordered by ID desc; if show_uncompleted is not set it returns all the requests. If there are no requests 0 will be returned.
 
 # Get specific requests
-URL: https://www.techgen.dk/AED/admin/get_specific_requests.php
+URL: https://www.techgen.dk/AED/admin/get_specific_request.php
 
 Type: POST request
 
