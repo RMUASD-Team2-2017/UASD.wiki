@@ -59,6 +59,19 @@ POST variables:
 The following will be returned:
 * **array**: JSON encoded array; if there are no requests 0 will be returned.
 
+# Get specific request single
+URL: https://www.techgen.dk/AED/admin/get_specific_request.php
+
+Type: POST request
+
+Description: Get the best (latest best based on location accuracy )AED requests in the system for a single requester.
+
+POST variables:
+* **request_id**: ID of the requester.
+
+The following will be returned:
+* **array**: JSON encoded array; if there are no requests 0 will be returned.
+
 # Set UAV from pre-flight check
 URL: https://www.techgen.dk/AED/admin/set_drone_preflight.php
 
