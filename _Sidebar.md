@@ -10,6 +10,7 @@ UASD Wiki
 - [[ROS Setup]]
 - [[Using messages and services]]
 - [[Nodes]]
+   + [[GCS Control]]
    + [[Drone Communication]]
    + [[Path Planner]]
      + [[Geofence]]
