@@ -12,4 +12,12 @@ The message received is a custom made message: "dockData.msg", which contains tw
 **Hardware**
 
 In order to keep the drone battery fully charged a charging platform have been build.
+The initial thoughts of the charging platform was to use magnetic connectors which would then automatically be disconnected when the drone took of. But instead of the magnetic connectors it was decided to make another design which is described below.
+
+The final charging platform design consists of a ground plate with six pillars created of laser-cut wood. On four of these pillars there are mounted aluminium plates which have been bend like a "v", these connectors are wired to the battery charger. The pillars are placed so that the they fit under the drone arms. 
+On the drone there is mounted connectors, which fit into the pillars "v"-connectors, and which is wired to the battery charging connector.
+
+The drawings for the laser-cut pieces can be found in dropbox under the CAD folder.
+
+
 
