@@ -38,7 +38,7 @@ URL: https://www.techgen.dk/AED/admin/get_requests.php
 
 Type: POST request
 
-Description: Get the AED requests in the system. NOTE: includes simple filtering functionality.
+Description: Get the AED requests in the system. NOTE: includes simple filtering functionality. Does not return unapproved and rejected requests.
 
 POST variables:
 * **show_uncompleted**: (_optional_) Set this to show only uncompleted requests.
@@ -205,3 +205,29 @@ POST variables:
 
 The following will be returned:
 * **status**: The status of the operation; 0 = no changes, 1 = database changed
+
+# Approve request
+URL: https://www.techgen.dk/AED/admin/approve_request.php
+
+Type: GET request
+
+Description: Approved the request specified.
+
+GET variables:
+* **request_id**: ID of a request in the system
+
+The following will be returned:
+* **redirect**: the script automatically redirects to show_requests.php
+
+# Reject request
+URL: https://www.techgen.dk/AED/admin/reject_request.php
+
+Type: GET request
+
+Description: Reject the request specified.
+
+GET variables:
+* **request_id**: ID of a request in the system
+
+The following will be returned:
+* **redirect**: the script automatically redirects to show_requests.php
