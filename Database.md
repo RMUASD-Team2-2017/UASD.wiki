@@ -40,6 +40,7 @@ The table has the following structure:
 4. **time**: GMT timestamp (format: yyyyMMddHHmm)
 4. **completed**: Request status; 0 = request received or in progress, date (format: yyyyMMddHHmm) = request completed
 5. **eta**: Estimated Time of Arrival to target location
+6. **approved**: Request approval field (0=not approved, 2=rejected, time= approved)
 
 # AED_smartphone_requests
 The 'AED_smartphone_requests' table contains all the requests (can hold multiple entries for each requester) received from the webpage / smartphone interface. Since the position of the requester can change both in regards to location and precision this table is able to contain multiple entries for each requester. It is the purpose of the GCS to chose the right position entry or a combination of these.
