@@ -43,6 +43,10 @@ The ConnectionMonitor is responsible of monitoring the state of the communicatio
 
 The monitor reports 9 states ranging from STATE_CON_OK = 'STATE_CON_OK' to failure of both telemetry (to Drone sniffing) and GSM in steps of `OK`, `TIMEOUT`, and `LOST`. A tenth state `STATE_CON_NOT_YET = 'STATE_NO_CON_YET'` reports that no heartbeat has been received yet.
 
+It must be provided functions to retrieve heartbeats of the desired links as arguments.
+
+## MavlinkListener
+This module also includes a simple listener which listens for heartbeats in mavlink connections. The time of heartbeats are stored and accessible with the `get_heartbeat()` method.
 
 # GpsModule.py
 
