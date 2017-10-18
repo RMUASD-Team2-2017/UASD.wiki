@@ -6,7 +6,7 @@ This is the main script which runs all other modules. The dronekit may be run in
 This module is responsible of starting and stopping all other threads, and in some cases provide communication between threads though this is sought to be minimal. 
 
 ## Thread control
-All threads run in a while loop based and are controlled using their parent class StoppableThread. StoppableThread is inspired by different resources online (which I cannot find anymore).
+All threads run in a while loop based and are controlled using their parent class StoppableThread. StoppableThread is inspired by different resources online (which I cannot find anymore). The thread is started with threadName.start() which invokes a run method which overrides the standard run method. The thread may be stopped using threadName.stop() which exits the while-loop in the run method (see one of the modules for an example). All cleanup must be performed after the while loop in the run method.
 
 ## Communication structures 
 * drone_handler_signal_queue: Holds signal from the DroneHandler. Use of a function is not possible, as the handler must be instantiated before OnboardCotrol because OnboardControl depends on it.
