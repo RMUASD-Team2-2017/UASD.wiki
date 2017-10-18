@@ -3,14 +3,18 @@ The Onboard Embedded System is a python program consisting of a number of module
 # OES.py
 This is the main script which runs all other modules. The dronekit may be run in this thread/scope, as it is not run in a seperate thread.
 
-This module is responsible of starting and stopping all other threads, and in some cases provide communication between threads though this is sought to be minimal.
+This module is responsible of starting and stopping all other threads, and in some cases provide communication between threads though this is sought to be minimal. 
 
-Communication structures:
+## Thread control
+All threads run in a while loop based and are controlled using their parent class StoppableThread. StoppableThread is inspired by different resources online (which I cannot find anymore).
+
+## Communication structures 
 * drone_handler_signal_queue: Holds signal from the DroneHandler. Use of a function is not possible, as the handler must be instantiated before OnboardCotrol because OnboardControl depends on it.
 * command_queue: Holds commands from GsmReceiver to OnboardControl
 * gsm_transmit_queue: Holds messages to be transmitted by GsmTalker
 
 # DroneHandler.py
+
 
 # GsmHandler.py
 
@@ -21,3 +25,8 @@ Communication structures:
 # GpsMonitor.py
 
 # OnboardControl.py
+
+# Requirements
+The following requirements may be installed with pip install - it may require sudo.
+* pika
+* utm 
