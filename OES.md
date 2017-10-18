@@ -25,7 +25,7 @@ The provided functionality is:
 * Loiter: Use built in flight controller feature to stay at current location.
 * Resume mission: Set flight controller to mission mode. NOTE: THIS IS NOT TESTED BY BJARKI!
 
-Furthermore the position is stored in a attribute accessible by the `get_position()` method, and every heartbeat is signaled using a queue. 
+Furthermore the position is stored in a attribute accessible by the `get_position()` method, and every heartbeat is signaled using a queue. These actions requires use of decorator functions which obtains access the the class using a peculiar hack developed by group 1.
  
 # GsmHandler.py
 
