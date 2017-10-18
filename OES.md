@@ -14,8 +14,15 @@ All threads run in a while loop based and are controlled using their parent clas
 * gsm_transmit_queue: Holds messages to be transmitted by GsmTalker
 
 # DroneHandler.py
-The DroneHandler creates and maintains a connection to the flight controller using dronekit.
+The DroneHandler creates and maintains a connection to the flight controller using dronekit. There are no threads in this class, as it is run in the main thread where it is accessible by other threads. A dronekit vehicle object is instantiated in the constructor and used for all control. 
 
+The provided functionality is:
+* Terminate flight: Disarm, even in-air. This might be expanded with descending to a low altitude first for safety reasons.
+* Return to launch: Use the built-in flight controller return to launch feature. Make sure it is configured properly.
+* Land at current location: Use the built-in flight controller land feature. Make sure it is configured properly.
+* Loiter: Use built in flight controller feature to stay at current location.
+* Resume mission: Set flight controller to mission mode. NOTE: THIS IS NOT TESTED BY BJARKI!
+ 
 # GsmHandler.py
 
 # ConnectionMonitor.py
