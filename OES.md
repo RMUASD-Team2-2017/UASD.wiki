@@ -49,7 +49,7 @@ It must be provided functions to retrieve heartbeats of the desired links as arg
 This module also includes a simple listener which listens for heartbeats in mavlink connections. The time of heartbeats are stored and accessible with the `get_heartbeat()` method.
 
 # GpsModule.py
-The GpsModule is a hardware driver responsible of receiving data from the external gps and making it available to the OES. The information is read from a serial interfae where the nmea GGA and GSA messages respectively provides position and DOP information. This information is available via the `get_position()` method wiht appropriate locking.
+The GpsModule is a hardware driver responsible of receiving data from the external gps and making it available to the OES. The information is read from a serial interfae where the nmea GGA and GSA messages respectively provides position and DOP information. This information is available via the `get_position()` method with appropriate locking.
 
 # GpsMonitor.py
 
