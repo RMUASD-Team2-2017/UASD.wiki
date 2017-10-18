@@ -36,7 +36,7 @@ The talker transmits messages from the gsm_transmit_queue to the /toGcs topic wh
 
 The topics may be changed using the `topic` argument.
 
-The queues are on purpose non-persistent as we don't want to receive old messages. At may be changed by making the queues durable and changing `delivery_mode` to 2.
+The queues are on purpose non-persistent as we don't want to receive old messages. And may be changed by making the queues durable and changing `delivery_mode` to 2.
 
 # ConnectionMonitor.py
 
