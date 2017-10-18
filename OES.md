@@ -24,6 +24,8 @@ The provided functionality is:
 * Land at current location: Use the built-in flight controller land feature. Make sure it is configured properly.
 * Loiter: Use built in flight controller feature to stay at current location.
 * Resume mission: Set flight controller to mission mode. NOTE: THIS IS NOT TESTED BY BJARKI!
+
+Furthermore the position is stored in a attribute accessible by the `get_position()` method, and every heartbeat is signaled using a queue. 
  
 # GsmHandler.py
 
