@@ -3,7 +3,7 @@ The Onboard Embedded System is a python program consisting of a number of module
 # OES.py
 This is the main script which runs all other modules. The dronekit may be run in this thread/scope, as it is not run in a seperate thread.
 
-This module is responsible of starting and stopping all other threads, and in some cases provide communication between threads though this is sought to be minimal. 
+This module is responsible of starting and stopping all other threads, and in some cases provide communication between threads though this is sought to be minimal. The rather peculiar while loop ensures keyboard interrupts are handled properly. It should probably be expanded to also handled other interrupt signals, like kill.
 
 ## Thread control
 All threads run in a while loop based and are controlled using their parent class StoppableThread. StoppableThread is inspired by different resources online (which I cannot find anymore). The thread is started with threadName.start() which invokes a run method which overrides the standard run method. The thread may be stopped using threadName.stop() which exits the while-loop in the run method (see one of the modules for an example). All cleanup must be performed after the while loop in the run method.
@@ -14,7 +14,7 @@ All threads run in a while loop based and are controlled using their parent clas
 * gsm_transmit_queue: Holds messages to be transmitted by GsmTalker
 
 # DroneHandler.py
-
+The DroneHandler creates and maintains a connection to the flight controller using dronekit.
 
 # GsmHandler.py
 
@@ -30,3 +30,5 @@ All threads run in a while loop based and are controlled using their parent clas
 The following requirements may be installed with pip install - it may require sudo.
 * pika
 * utm 
+* dronekit
+* pymavlink
