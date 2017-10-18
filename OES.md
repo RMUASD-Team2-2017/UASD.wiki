@@ -52,6 +52,8 @@ This module also includes a simple listener which listens for heartbeats in mavl
 The GpsModule is a hardware driver responsible of receiving data from the external gps and making it available to the OES. The information is read from a serial interfae where the nmea GGA and GSA messages respectively provides position and DOP information. This information is available via the `get_position()` method with appropriate locking.
 
 # GpsMonitor.py
+The GpsMonitor
+
 
 # OnboardControl.py
 
