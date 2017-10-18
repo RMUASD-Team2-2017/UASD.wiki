@@ -39,6 +39,9 @@ The topics may be changed using the `topic` argument.
 The queues are on purpose non-persistent as we don't want to receive old messages. And may be changed by making the queues durable and changing `delivery_mode` to 2.
 
 # ConnectionMonitor.py
+The ConnectionMonitor is responsible of monitoring the state of the communication lines. It is prepared to monitor gsm, sniffing mavlink to and from the drone, and the serial connection to telemetry port 2 of the flight controller. At the moment it only monitors gsm and sniffing from the ground, as the GCS is responsible of monitoring the connection from the drone, and serial connection is not expected to fail. The serial connection monitoring may be implemented as a simple override that reports master failure as the OES will not be able to control anything, if this is broken.
+
+The monitor reports 9 states ranging from STATE_CON_OK = 'STATE_CON_OK' to failure of both telemetry (to Drone sniffing) and GSM in steps of `OK`, `TIMEOUT`, and `LOST`. A tenth state `STATE_CON_NOT_YET = 'STATE_NO_CON_YET'` reports that no heartbeat has been received yet.
 
 
 # GpsModule.py
