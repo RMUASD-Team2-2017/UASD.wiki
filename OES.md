@@ -28,8 +28,18 @@ The provided functionality is:
 Furthermore the position is stored in a attribute accessible by the `get_position()` method, and every heartbeat is signaled using a queue. These actions requires use of decorator functions which obtains access the the class using a peculiar hack developed by group 1.
  
 # GsmHandler.py
+The GsmHandler holds a GsmReceiver and a GsmTalker class. 
+
+The receiver receives messages on the /toDrone topic and adds them to a command_queue which is intended to be consumed by OnboardControl that may e.g. abort the mission. The time of heartbeat messages are marked and may be acessed with the `get_heartbeat()` method which is appropriately locked.
+
+The talker transmits messages from the gsm_transmit_queue to the /toGcs topic whenever a message is available. 
+
+The topics may be changed using the `topic` argument.
+
+The queues are on purpose non-persistent as we don't want to receive old messages. At may be changed by making the queues durable and changing `delivery_mode` to 2.
 
 # ConnectionMonitor.py
+
 
 # GpsModule.py
 
