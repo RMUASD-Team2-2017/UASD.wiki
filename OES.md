@@ -5,3 +5,14 @@ This is the main script which runs all other modules. The dronekit may be run in
 
 This module is responsible of starting and stopping all other threads, and in some cases provide communication between threads though this is sought to be minimal.
 
+# DroneHandler.py
+
+# GsmHandler.py
+
+# ConnectionMonitor.py
+
+# GpsModule.py
+
+# GpsMonitor.py
+
+# OnboardControl.py
