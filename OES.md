@@ -16,7 +16,7 @@ All threads run in a while loop based and are controlled using their parent clas
 * gsm_transmit_queue: Holds messages to be transmitted by GsmTalker
 
 # DroneHandler.py
-The DroneHandler creates and maintains a connection to the flight controller using dronekit. There are no threads in this class, as it is run in the main thread where it is accessible by other threads. A dronekit vehicle object is instantiated in the constructor and used for all control. 
+The DroneHandler creates and maintains a connection to the flight controller using dronekit. There are no threads in this class, as it is run in the main thread where its methods are accessible by other threads. A dronekit vehicle object is instantiated in the constructor and used for all control. Every access to methods and attributes are protected by a `threading.Lock()` as dronekit is reported not threadsafe.
 
 The provided functionality is:
 * Terminate flight: Disarm, even in-air. This might be expanded with descending to a low altitude first for safety reasons.
