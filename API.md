@@ -215,9 +215,10 @@ Description: Approved the request specified.
 
 GET variables:
 * **request_id**: ID of a request in the system
+* **page**: redirection page
 
 The following will be returned:
-* **redirect**: the script automatically redirects to show_requests.php
+* **redirect**: the script automatically redirects to the page specified
 
 # Reject request
 URL: https://www.techgen.dk/AED/admin/reject_request.php
@@ -228,6 +229,7 @@ Description: Reject the request specified.
 
 GET variables:
 * **request_id**: ID of a request in the system
+* **page**: redirection page
 
 The following will be returned:
-* **redirect**: the script automatically redirects to show_requests.php
+* **redirect**: the script automatically redirects to the page specified
