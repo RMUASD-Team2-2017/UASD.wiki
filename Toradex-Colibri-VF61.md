@@ -12,10 +12,8 @@ sudo apt-get install dosfstools e2fsprogs gawk mtools parted
 sudo apt-get install zlib1g:i386 liblzo2-2:i386 libuuid1:i386 libusb-1.0-0:i386
 ```
 ### Install and Configure Serial Monitor
-Install minicom to be able to communicate with the board via the serial bus
-
-`sudo apt-get install minicom`
-
+Install minicom to be able to communicate with the board via the serial bus  
+`sudo apt-get install minicom`  
 Run minicom as admin with the settings option `-s`
 Change the `Serial port setup` to:
 
@@ -54,19 +52,22 @@ Attempts were also made to install ROS on the excisting OS(Ångström) but since
 ### Dronekit installation
 
 Install the required packages
-`opkg update`
+
+`opkg update`  
 `opkg install python-numpy gcc python-dev libxml2 libxml2-dev pymavlink pymavlink-dev binutils python-lxml-dev libxslt-dev`
-Then install Dronekit 
+
+Then install Dronekit  
 `CFLAGS="-Wno-switch" pip install dronekit pymavlink==2.2.5`
-and optionally dronekit-sitl
+
+and optionally dronekit-sitl  
 `CFLAGS="-Wno-switch" pip install dronekit-sitl pymavlink==2.2.5`
 
 ### Dronekit usage (untested yet)
 
-Communication with the drone can work through the USB port by setting `stty -F /dev/ttyAMC0 #baudrate`
+Communication with the drone can work through the USB port by setting `stty -F /dev/ttyAMC0 #baudrate`  
 where #baudrate is the desired rate of the comunication. 
 
-The same port can be set when using dronekit.
+The same port can be set when using dronekit.  
 `eg. "vehicle = connect("/dev/ttyAMC0", baud=921600 , wait_ready=True)"`
 
 Also one could potentially use UART-C or UART-B(requires RTS/CTS) controls
