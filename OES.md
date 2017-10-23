@@ -54,7 +54,7 @@ The GpsModule is a hardware driver responsible of receiving data from the extern
 # GpsMonitor.py
 The GpsMonitor is responsible for monitoring the state of the "internal" gps in the flight controller and the external gps connected to the OES. The comparison is performed much like in the ConnectionMonitor, however only the worst of the two stated are reported. The states are 'STATE_OK', 'STATE_TIMEOUT' (loss in an accepted amount of time), and 'STATE_LOST' (loss above accepted time). The monitor is prepared to report whether one or both gps signals are lost but this is not yet implemented.
 
-If the state is not 'STATE_TIMEOUT' or 'STATE_LOST' the distance between the positions are further calculated. If the distance is below a threshold 'STATE_TIMEOUT' is reported otherwise 'STATE_MISMATCH' is reported.
+If the state is not 'STATE_TIMEOUT' or 'STATE_LOST' the distance between the positions are further calculated. If the distance is below a threshold 'STATE_OK' is reported otherwise 'STATE_MISMATCH' is reported.
 
 All states are reported using the signal_function attribute which is in fact a function from the OnboardControl module.
 
