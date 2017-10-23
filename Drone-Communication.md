@@ -39,4 +39,4 @@ The mavros seems to be rather unstable, as it returns success on service calls e
 In case other parameters need to be changed a fill list is found here: https://dev.px4.io/en/advanced/parameter_reference.html
 
 # Timesync error in mavros GCS
-If it is experienced that the mavros GCS continually sends timesync messages to the PixHawk FC it is a problem between the translation of time formats and can be fixed by disabling the time synchronization between the mavros GCS and the PixHawk FC. To disable the time synchronzation change **~conn/timesync** to **0.0**
+If it is experienced that the mavros GCS continually sends timesync messages to the PixHawk FC it is a problem between the translation of time formats and can be fixed by disabling the time synchronization between the mavros GCS and the PixHawk FC. To disable the time synchronzation change **~conn/timesync** to **0.0** in **px4_config.yaml**
