@@ -73,4 +73,4 @@ The same port can be set when using dronekit.
 Also one could potentially use UART-C or UART-B(requires RTS/CTS) controls
 UART-C corresponds to `/dev/ttyLP1` and UART-B to `/dev/ttyLP2`
 
-Tried to use both(not at the same time) UART-B and UART-C to communicate with the flight controller(PIXHAWK 2) in the telemetry port 2 unfortunatelly without much success. 
+Tried to use both(not at the same time) UART-B and UART-C to communicate with the flight controller(Pixhawk 2.1) in the telemetry port 2 unfortunatelly without much success. 
