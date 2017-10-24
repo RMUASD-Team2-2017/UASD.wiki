@@ -30,7 +30,7 @@ Furthermore the position is stored in a attribute accessible by the `get_positio
 # GsmHandler.py
 The GsmHandler holds a GsmReceiver and a GsmTalker class. 
 
-The receiver receives messages on the /toDrone topic and adds them to a command_queue which is intended to be consumed by OnboardControl that may e.g. abort the mission. The time of heartbeat messages are marked and may be acessed with the `get_heartbeat()` method which is appropriately locked.
+The receiver receives messages on the /toDrone topic and adds them to the gsm_command_queue which is  consumed by OnboardControl that may e.g. abort the mission. The time of heartbeat messages are marked and may be accessed with the `get_heartbeat()` method which is appropriately locked.
 
 The talker transmits messages from the gsm_transmit_queue to the /toGcs topic whenever a message is available. 
 
