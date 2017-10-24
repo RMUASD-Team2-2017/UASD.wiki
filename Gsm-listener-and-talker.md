@@ -6,4 +6,4 @@ The listener listens to rabbitmq on the topic `/toGcs`. The received messages ar
 # Talker
 The talker publishes any message received on the rostopic `/gsm_talker/toDrone` onto the rabbitmq topic `/toDrone`. For thread safety in pika and ros the messages are pushed to a queue from callbacks in ros and transmitted using a loop in pika.
 
-The type and value fields of the ros message is translated to the same fields in the rabbitmq json message. The opposite happens when converting from rabbitmq json messages to ros messages.
+The type and value fields of the ros message is translated to the same fields in the rabbitmq json message. The opposite happens when converting from rabbitmq json messages to ros messages. See OnboardControl in OES for supported commands.
