@@ -59,7 +59,7 @@ If the state is not 'STATE_TIMEOUT' or 'STATE_LOST' the distance between the pos
 All states are reported using the signal_function attribute which is in fact a function from the OnboardControl module.
 
 # OnboardControl.py
-The OnboardControl is the central element which receives all signals takes actions when required. The signals are received using methods, provided to other modules, which updates attributes of the OnboardControl class with appropriate locking. 
+The OnboardControl is the central element which receives all signals and takes actions when required. The signals are received using methods, provided to other modules, which updates attributes of the OnboardControl class with appropriate locking. Gsm commands are received through the gsm_command_queue. 
 
 The control is performed in a loop that runs at a standard rate of 2 Hz which may be customized using the rate argument. The control checks whether one of the attributes, representing the state of the other modules, is within one of the action lists. The implementation simply checks the action lists with decreasing priority. All states which requires actions must this be placed in the appropriate action list while all others should be placed in the no action list.
 
@@ -68,6 +68,11 @@ The action lists are (listed with decreasing priority):
 * Land here
 * Return to launch
 * Wait here
+
+The gsm commands sets flags which are checked along with the actions queues. At the moment we support these gsm commands:
+* Terminate flight
+* Land here
+* Return to launch
 
 The only action which may be recovered is "wait here" and this is thus also the only action which may be invoked more than once. This is implemented as a timer that clears the `wait_here_activated` boolean that blocks for another invocation of the action after a desired time. This also reenables the mission mode on the fc. NOTE: REENABLING MISSION IS NOT TESTED YET. All actions may be overridden by an action with a higher priority. The actions are executed as a call to the appropriate function in the DroneHandler. 
 
