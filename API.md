@@ -233,3 +233,17 @@ GET variables:
 
 The following will be returned:
 * **redirect**: the script automatically redirects to the page specified
+
+# Complete request
+URL: https://www.techgen.dk/AED/admin/complete_request.php
+
+Type: GET request
+
+Description: Complete the request specified.
+
+GET variables:
+* **request_id**: ID of a request in the system
+* **page**: redirection page
+
+The following will be returned:
+* **redirect**: the script automatically redirects to the page specified
