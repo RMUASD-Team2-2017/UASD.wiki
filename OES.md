@@ -30,7 +30,7 @@ Furthermore the position is stored in a attribute accessible by the `get_positio
 # GsmHandler.py
 The GsmHandler holds a GsmReceiver and a GsmTalker class. 
 
-The receiver receives messages on the /toDrone topic and adds them to the gsm_command_queue which is  consumed by OnboardControl that may e.g. abort the mission. The time of heartbeat messages are marked and may be accessed with the `get_heartbeat()` method which is appropriately locked.
+The receiver receives messages on the /toDrone topic and adds them to the gsm_command_queue which is  consumed by OnboardControl that may e.g. abort the mission. For supported commands see OnboardControl below. The time of heartbeat messages are marked and may be accessed with the `get_heartbeat()` method which is appropriately locked.
 
 The talker transmits messages from the gsm_transmit_queue to the /toGcs topic whenever a message is available. 
 
@@ -70,9 +70,9 @@ The action lists are (listed with decreasing priority):
 * Wait here
 
 The gsm commands sets flags which are checked along with the actions queues. At the moment we support these gsm commands:
-* Terminate flight
-* Land here
-* Return to launch
+* Terminate flight (json type ACTION_TERMINATE)
+* Land here (json type ACTION_LAND_HERE)
+* Return to launch (json type ACTION_RETURN_TO_LAUNCH)
 
 The only action which may be recovered is "wait here" and this is thus also the only action which may be invoked more than once. This is implemented as a timer that clears the `wait_here_activated` boolean that blocks for another invocation of the action after a desired time. This also reenables the mission mode on the fc. NOTE: REENABLING MISSION IS NOT TESTED YET. All actions may be overridden by an action with a higher priority. The actions are executed as a call to the appropriate function in the DroneHandler. 
 
