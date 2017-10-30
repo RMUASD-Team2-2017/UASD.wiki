@@ -5,7 +5,10 @@
 
 ### [GPIO, Analog-In and PWM Pins on the Iris Carrier Board](http://docs.toradex.com/100069-iris-datasheet.pdf)
 
-<!-- Extension Connector (X16) -->
+**Extension Connector (X16)**
+
+-------
+
 | Pin |    Signal Name    | Port |  I/O | Type Voltage|
 |:-----:|-------------------|:--------------:|:-------:|:----:|
 | 13 | SODIMM_98 (GPIO)  | 46 |  I/O | +3.3V|
@@ -28,9 +31,12 @@
 
 ### [GPIO, Analog-In and PWM Pins on the Viola Carrier Board](http://docs.toradex.com/102879-colibri-arm-viola-carrier-board-datasheet.pdf)
 
-<!-- Extension Connector (X16) -->
-| Pin |    Signal Name    | Port |  I/O | Type Voltage|
-|:-----:|-------------------|:--------------:|:-------:|:----:|
+**Extension Connector (X9)**
+
+-------
+
+| Pin |    Signal Name    | Port |  I/O | Type Voltage| Pull-Up/Pull-Down
+|:-----:|-------------------|:--------------:|:-------:|:----:|:--:|
 | 8  | SODIMM_135 (GPIO) | 89 | I/O | +3.3V |
 | 9  | SODIMM_98 (GPIO)  | 46 | I/O | +3.3V |
 | 10 | SODIMM_133 (GPIO) | 88 | I/O | +3.3V |
@@ -40,8 +46,8 @@
 | 14 | SODIMM_85 (GPIO)  | 53 | I/O | +3.3V |
 | 15 | SODIMM_79(GPIO)   | 49 | I/O | +3.3V |
 | 16 | SODIMM_45 (GPIO)  | 41 | I/O | +3.3V |
-| 17 | SODIMM_55 (GPIO)  | 39 | I/O | +3.3V |
-| 18 | SODIMM_63 (GPIO)  | 38 | I/O | +3.3V |
+| 17 | SODIMM_55 (GPIO)  | 39 | I/O | +3.3V | 100K to +3.3V
+| 18 | SODIMM_63 (GPIO)  | 38 | I/O | +3.3V | 100K to +3.3V
 | 34 | UART_C_TXD | 21 | O | +3.3V |
 | 35 | UART_C_RXD | 19 | I | +3.3V |
 | 36 | UART_B_TXD | 38 | O | +3.3V |
@@ -56,6 +62,15 @@
 | 48 | ANALOG_IN1 | ADC1SE8 | I | +3.3V |
 | 49 | ANALOG_IN2 | ADC0SE9 | I | +3.3V |
 | 50 | ANALOG_IN3 | ADC1SE9 | I | +3.3V |
+
+
+**Audio Coonnector (X10)**
+
+-------
+
+| Pin |    Signal Name    | Port |  I/O | Type Voltage| Pull-Up/Pull-Down
+|:-----:|-------------------|:--------------:|:-------:|:----:|:--:|
+| 12  | SODIMM_75 (GPIO) | 91 | I/O | +3.3V |
 
 ### [GPIO mapping](https://www.toradex.com/community/questions/514/gpio-mapping.html)
 
