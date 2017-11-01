@@ -6,6 +6,7 @@ UASD Wiki
 - [[Toradex Colibri VF61]]
    + [[GPIOs]]
    + [[Communication_with_Pixhawk]]
+   + [[LED Control]]
 
 ### ROS
 - [[ROS Setup]]
