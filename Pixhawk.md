@@ -1,0 +1,2 @@
+# Safety switch
+To disable the IO safety switch on the Here GNSS change parameter `CBRK_IO_SAFETY` to `22027`; see more at [Safety switch](https://pixhawk.drotek.com/en/qgroundcontrol/safety%20switch.html)
