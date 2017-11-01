@@ -18,6 +18,7 @@
         - One can check the version using synaptic package manager ``` sudo synaptic```
         - Remove the wrong version with ```sudo apt-get remove ros-kinetic-mavlink```
         - Install the right one by double clicking the ```ros-kinetic-mavlink_2017.8.8-0xenial-20170807-233439-0800_amd64.deb``` file available in depends in this repository.
+1. The MAVLink communication requires (at least in simulation) a specific version of the sensor_msgs package included in the depends folder on this repo's master branch. Make sure to include this in your catkin workspace and compile it before running the drone communication node (This is prompted by the mavros px4 simulation complaining about the mavros_msgs/BatteryStatus message).
 
 #### Setup
 
