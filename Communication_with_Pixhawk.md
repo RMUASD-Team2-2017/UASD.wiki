@@ -4,8 +4,6 @@
 Communication with the drone can work through the USB port by setting `stty -F /dev/ttyAMC0 #baudrate`
 where #baudrate is the desired rate of the communication. 
 
-The corresponding ports on the Pixhawk can be found [here](http://www.hex.aero/wp-content/uploads/2016/07/DRS_Pixhawk-2-17th-march-2016.pdf)
- 
 The same port can be set when using dronekit.
 
 `eg. "vehicle = connect("/dev/ttyAMC0", baud=921600 , wait_ready=True)"`
@@ -24,3 +22,4 @@ The problem that occurs is that with dronekit when trying to connect to the tele
 
 Tests were also conducted without the "wait_ready" parameter in dronekit. Those tests had as a target to "trick" dronekit in not waiting to get all the parameters thus attempting to see weather the issue lies with dronekit or the physical connection.
 
+Also tested the connection with the FTDI cable, and while it worked on the computer with the same version of dronekit as the OES it still gave in the output "Link timeout, no heartbeat in last 5 seconds" but this time it also managed to "...link restored."" restore the link. However there were still no further information from the board.
