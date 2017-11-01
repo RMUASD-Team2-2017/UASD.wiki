@@ -78,7 +78,7 @@ The gsm commands sets flags which are checked along with the actions queues. At 
 
 The only action which may be recovered is "wait here" and this is thus also the only action which may be invoked more than once. This is implemented as a timer that clears the `wait_here_activated` boolean that blocks for another invocation of the action after a desired time. This also reenables the mission mode on the fc. NOTE: REENABLING MISSION IS NOT TESTED YET. All actions may be overridden by an action with a higher priority. The actions are executed as a call to the appropriate function in the DroneHandler.
 
-The OnboardControl is only active when the drone is not in `MANUAL` mode to ensure that manual override is always possible
+The OnboardControl is only active when the drone is not in `MANUAL` mode to ensure that manual override is always possible.
 
 # Requirements
 The following requirements may be installed with pip install - it may require sudo.
