@@ -7,6 +7,7 @@ UASD Wiki
 
 ### ROS
 - [[ROS Setup]]
+- [[GCS Flight Setup]]
 - [[Using messages and services]]
 - [[Nodes]]
    + [[GCS Control]]
