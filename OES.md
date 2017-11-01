@@ -25,7 +25,7 @@ The provided functionality is:
 * Loiter: Use built in flight controller feature to stay at current location.
 * Resume mission: Set flight controller to mission mode. NOTE: THIS IS NOT TESTED BY BJARKI!
 
-Furthermore the position is stored in a attribute accessible by the `get_position()` method, and every heartbeat is signaled using a queue. These actions requires use of decorator functions which obtains access the the class using a peculiar hack developed by group 1.
+Furthermore the position and mode is stored in a attributes accessible by the `get_position()` and `get_mode()` methods, and every heartbeat is signaled using a queue. These actions requires use of decorator functions which obtains access the the class using a peculiar hack developed by group 1.
  
 # GsmHandler.py
 The GsmHandler holds a GsmReceiver and a GsmTalker class. 
@@ -76,7 +76,9 @@ The gsm commands sets flags which are checked along with the actions queues. At 
 * Land here (json type ACTION_LAND_HERE)
 * Return to launch (json type ACTION_RETURN_TO_LAUNCH)
 
-The only action which may be recovered is "wait here" and this is thus also the only action which may be invoked more than once. This is implemented as a timer that clears the `wait_here_activated` boolean that blocks for another invocation of the action after a desired time. This also reenables the mission mode on the fc. NOTE: REENABLING MISSION IS NOT TESTED YET. All actions may be overridden by an action with a higher priority. The actions are executed as a call to the appropriate function in the DroneHandler. 
+The only action which may be recovered is "wait here" and this is thus also the only action which may be invoked more than once. This is implemented as a timer that clears the `wait_here_activated` boolean that blocks for another invocation of the action after a desired time. This also reenables the mission mode on the fc. NOTE: REENABLING MISSION IS NOT TESTED YET. All actions may be overridden by an action with a higher priority. The actions are executed as a call to the appropriate function in the DroneHandler.
+
+The OnboardControl is only active when the drone is not in `MANUAL` mode to ensure that manual override is always possible
 
 # Requirements
 The following requirements may be installed with pip install - it may require sudo.
