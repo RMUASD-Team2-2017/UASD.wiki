@@ -1,0 +1,27 @@
+###### 1.11.2017 Bjarki
+
+If running in simulation, in two terminals, run the following two commands:
+```
+cd <path-to-px4-firmware>/Firmware && make posix_sitl_default gazebo
+```
+```
+roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557"
+```
+
+In order to start all the ROS nodes silently, run the command:
+```
+roslaunch gcs ground_control_station.launch
+```
+In order to start all the ROS nodes silently in the background while listening to the gcs_control_node, run:
+```
+nohup rosrun gcs docking_station_node &
+nohup rosrun gcs path_planner_node &
+nohup rosrun gcs web_interface_node.py &
+nohup rosrun gcs pre_flight_node.py &
+nohup rosrun gcs drone_communication_node &
+rosrun gcs gcs_control_node
+```
+
+In order to listen to debug messages from the nodes, remove the nohup command from the above command.
+
+With the gcs_control_node in idle state and all other nodes running, approve a request on the server to send the drone off to the corresponding coordinates.
