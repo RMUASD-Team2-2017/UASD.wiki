@@ -52,11 +52,13 @@ This module also includes a simple listener which listens for heartbeats in mavl
 The GpsModule is a hardware driver responsible of receiving data from the external gps and making it available to the OES. The information is read from a serial interfae where the nmea GGA and GSA messages respectively provides position and DOP information. This information is available via the `get_position()` method with appropriate locking.
 
 # GpsMonitor.py
-The GpsMonitor is responsible for monitoring the state of the "internal" gps in the flight controller and the external gps connected to the OES. The comparison is performed much like in the ConnectionMonitor, however only the worst of the two stated are reported. The states are 'STATE_OK', 'STATE_TIMEOUT' (loss in an accepted amount of time), and 'STATE_LOST' (loss above accepted time). The monitor is prepared to report whether one or both gps signals are lost but this is not yet implemented.
+The GpsMonitor is responsible for monitoring the state of the "internal" gps in the flight controller and the external gps connected to the OES. The comparison is performed much like in the ConnectionMonitor, however only the worst of the two states are reported. The states are 'STATE_OK', 'STATE_TIMEOUT' (loss in an accepted amount of time), and 'STATE_LOST' (loss above accepted time). The monitor is prepared to report whether one or both gps signals are lost but this is not yet implemented.
 
 If the state is not 'STATE_TIMEOUT' or 'STATE_LOST' the distance between the positions are further calculated. If the distance is below a threshold 'STATE_OK' is reported otherwise 'STATE_MISMATCH' is reported.
 
 All states are reported using the signal_function attribute which is in fact a function from the OnboardControl module.
+
+If a geofence is loaded by passing the argument `geofencefile=somepath` the point is checked for inclusion in the geofence polygon. The check is only performed if all other checks are okay. If the point is within in the geofence `STATE_OK` is signalled, if not the signal is `STATE_GEOFENCE_BREACH`. The geofence is based on the point-in-polygon method and the algorithm is copied from here: http://www.dgp.toronto.edu/~mac/e-stuff/point_in_polygon.py (more copyright information in function description in comment block). The geofence operates in UTM and converts all points to UTM. The test point must be converted to UTM before testing.
 
 # OnboardControl.py
 The OnboardControl is the central element which receives all signals and takes actions when required. The signals are received using methods, provided to other modules, which updates attributes of the OnboardControl class with appropriate locking. Gsm commands are received through the gsm_command_queue. 
