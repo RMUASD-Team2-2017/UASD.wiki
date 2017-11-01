@@ -4,6 +4,8 @@
 Communication with the drone can work through the USB port by setting `stty -F /dev/ttyAMC0 #baudrate`
 where #baudrate is the desired rate of the communication. 
 
+The corresponding ports on the Pixhawk can be found [here](http://www.hex.aero/wp-content/uploads/2016/07/DRS_Pixhawk-2-17th-march-2016.pdf)
+ 
 The same port can be set when using dronekit.
 
 `eg. "vehicle = connect("/dev/ttyAMC0", baud=921600 , wait_ready=True)"`
