@@ -3,10 +3,7 @@ UASD Wiki
 
 - [[Home]]
 - [[Weather Data]]
-- [[Toradex Colibri VF61]]
-   + [[GPIOs]]
-   + [[Communication_with_Pixhawk]]
-   + [[LED Control]]
+
 
 ### ROS
 - [[ROS Setup]]
@@ -30,3 +27,7 @@ UASD Wiki
 - [[Pixhawk]]
 - [[Interfaces]]
 - [[OES]]
+- [[Toradex Colibri VF61]]
+   + [[GPIOs]]
+   + [[Communication_with_Pixhawk]]
+   + [[LED Control]]
