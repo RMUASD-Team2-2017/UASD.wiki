@@ -1,4 +1,4 @@
-###### 1.11.2017 Bjarki
+###### 6.11.2017 Bjarki
 
 If running in simulation, in two terminals, run the following two commands:
 ```
@@ -22,6 +22,6 @@ nohup rosrun gcs drone_communication_node &
 rosrun gcs gcs_control_node
 ```
 
-In order to listen to debug messages from the nodes, remove the nohup command from the above command.
+In order to listen to debug messages from the nodes, remove the nohup command from the above command. Remember to kill the background processes (using e.g. ```kill $(jobs -p)```) when you want to start the test over.
 
 With the gcs_control_node in idle state and all other nodes running, approve a request on the server to send the drone off to the corresponding coordinates.
