@@ -22,7 +22,7 @@ _crossed RX and TX_
 | 3DR | S3  | S4  | S5  | S2  | S6  | S1  |
 
 ## Sniffing
- - The wiring are as follows:
+The wiring are as follows:
  - Black: GND
  - Yellow: Drone TX and GCS RX
  - Red: Drone RX and GCS TX
