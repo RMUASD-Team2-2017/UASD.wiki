@@ -29,6 +29,7 @@ The services must be called consecutively, until the return true and success. Th
 * statemachine in control():
    * WAIT_FOR_CONNECTION: Waits for drone connection
    * SETUP:
+      * NOTE: The setup cannot continue until the mode is switched to anything but manual on the rc.
       * Clears eventual onboard mission waypoints 
       * disables datalink loss failsafe (by setting parameter NAV_DLL_ACT value to 0), as it prevents mission operation in simulation
       * sets the mode to AUTO.MISSION
