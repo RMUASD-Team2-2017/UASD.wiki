@@ -7,19 +7,19 @@ The PX4 also comes with a 6 pin JST GH to 6 pin Hirose DF13 (not the same as 6 p
 Refer to [LambDrive](https://www.lambdrive.com/depot/Robotics/Controller/PixhawkFamily/Connector/index.html) for connectors.
 
 ## Connections
-| Device | S1  | S2  | S3  | S4  | S5  | S6  |
-| ------ | ----| --- | ----| --- | ----| --- |
-| PX4    | 5V  | RX  | TX  | CTS | RTS | GND |
-| 3DR    | GND | CTS | 5V  | RX  | TX  | RTS |
+| Device    | S1  | S2  | S3  | S4  | S5  | S6  |
+| --------- | ----| --- | ----| --- | ----| --- |
+| PX4       | 5V  | RX  | TX  | CTS | RTS | GND |
+| 3DR Clone | GND | CTS | 5V  | RX  | TX  | RTS |
 
 ## Wiring
 3DR signal order adapted to the PX4 signal order.
 
 _crossed RX and TX_
 
-| PX4 | S1  | S2  | S3  | S4  | S5  | S6  |
-| --- | ----| --- | ----| --- | ----| --- |
-| 3DR | S3  | S4  | S5  | S2  | S6  | S1  |
+| PX4       | S1  | S2  | S3  | S4  | S5  | S6  |
+| --------- | ----| --- | ----| --- | ----| --- |
+| 3DR Clone | S3  | S4  | S5  | S2  | S6  | S1  |
 
 ## Sniffing
 The wiring are as follows:
