@@ -12,6 +12,8 @@ Refer to [LambDrive](https://www.lambdrive.com/depot/Robotics/Controller/Pixhawk
 | PX4       | 5V  | RX  | TX  | CTS | RTS | GND |
 | 3DR Clone | GND | CTS | 5V  | RX  | TX  | RTS |
 
+PX4 and the original 3DR telemetry module uses the same wiring order; see [image](http://www.robotshop.com/blog/en/files/3dr-radio-pinout1.jpg)
+
 ## Wiring
 3DR signal order adapted to the PX4 signal order.
 
@@ -26,6 +28,13 @@ The wiring are as follows:
  - Black: GND
  - Yellow: Drone TX and GCS RX
  - Red: Drone RX and GCS TX
+
+## Telemetry setup
+The original 3DR modules are setup as follows:
+ - NETID: 101
+
+The fake 3DR modules are setup as follows:
+ - NETID: 100
 
 ## Drivers
 [SILICON LABS](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers)
