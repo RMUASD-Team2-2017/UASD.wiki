@@ -10,9 +10,13 @@ The battery monitor on the drone has given some headaches since it is showing a 
 
 ## Flight time test
 The test was conducted at an ambient temperature of 9 degC with a wind speed of 8 kt from the South. The drone was kept in a constant position using position hold during the entire test; only with a couple of landings to manually ensure the battery SoC.
+
 ### Battery type 1
 The time from SoC 100% to ~20% (returning to 25% to 30% after chemically settling) is ~11min.
+<em>2 batteries used for the test<em>
+
 ### Battery type 2
 The time from SoC 100% to ~20% (returning to ~30% after chemically settling) is ~12min.
+<em>1 battery used for the test<em>
 
 
