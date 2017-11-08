@@ -4,7 +4,7 @@ MAVROS has a launch file for the PX4, namely px4.launch, which adds plugins and 
 
 The uasd.launch given below is a stripped down MAVROS launch file provided by our supervisor that only starts MAVROS. No parameters, missions, or other stuff are thus transmitted providing a faster startup.
 
-# uasd_drone.launch
+# mavros_uasd_drone.launch
 ```
 <launch>
     <node pkg="mavros" type="mavros_node" name="mavros" clear_params="true" respawn="true">
@@ -16,7 +16,7 @@ The uasd.launch given below is a stripped down MAVROS launch file provided by ou
 </launch>
 ```
 
-# uasd_simulation.launch
+# mavros_uasd_simulation.launch
 ```
 <launch>
     <node pkg="mavros" type="mavros_node" name="mavros" clear_params="true" respawn="true">
