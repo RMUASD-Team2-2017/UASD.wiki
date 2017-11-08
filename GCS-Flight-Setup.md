@@ -8,7 +8,7 @@ cd <path-to-px4-firmware>/Firmware && make posix_sitl_default gazebo
 roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557"
 ```
 
-For a clean mavros version without px4 additions, run:
+For a clean mavros version without px4 additions, run (contents of uasd.launch specified in mavros section):
 ```
 roslaunch mavros uasd.launch fcu_url:="udp://:14540@127.0.0.1:14557"
 ```
