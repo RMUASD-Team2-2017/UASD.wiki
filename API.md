@@ -72,6 +72,19 @@ POST variables:
 The following will be returned:
 * **array**: JSON encoded array; if there are no requests 0 will be returned.
 
+# Get request stop (terminate, abort, land)
+URL: https://www.techgen.dk/AED/admin/get_request_stop.php
+
+Type: POST request
+
+Description: Get the stopped state of the specified request ID.
+
+POST variables:
+* **request_id**: ID of the requester.
+
+The following will be returned:
+* **char or int**: JSON encoded char or int; (int)0 = no corresponding entry, "0" = normal, "1" = terminate, "2" = abort, "3" = land.
+
 # Set UAV from pre-flight check
 URL: https://www.techgen.dk/AED/admin/set_drone_preflight.php
 
