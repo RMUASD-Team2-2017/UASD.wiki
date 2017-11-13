@@ -24,8 +24,13 @@ Pre flight data is set using the topic **/web_interface/listen/set_preflight_dat
 The message is of type setPreflightData.msg which includes:
 * **waypoint** cur_position:  The current position (at the gcs)
 * **waypoint** target_position: Position of the request
-* **waypoint**[] path : The path returned by the path planner
+* **path** path_waypoints : The path returned by the path planner
 * **std_msgs/String** weather: A string describing the weather (just for documentation)
+* **float32** wind: The wind reported by the preflight check.
+* **float32** humidity: The hmiditye reported by the preflight check.
+* **float32** temperature: The temperature reported by the preflight check.
+
+NOTE: At the moment path is used to generate cur_position and target_position in the webinterface node. Wind, humidity and temperature are likewise used to generate the weather string. cur_position, target_position, and weather may thus be empty in the message.
 
 ## Set UAV state
 The UAV state refers to the terms adapted from Falck (and expanded to fit the task) to describe the state of an operation as described in the database wiki. Note that the database will reject a wrong state!
