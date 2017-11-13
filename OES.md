@@ -60,6 +60,11 @@ All states are reported using the signal_function attribute which is in fact a f
 
 If a geofence is loaded by passing the argument `geofencefile=somepath` the point is checked for inclusion in the geofence polygon. The check is only performed if all other checks are okay. If the point is within in the geofence `STATE_OK` is signalled, if not the signal is `STATE_GEOFENCE_BREACH`. The geofence is based on the point-in-polygon method and the algorithm is copied from here: http://www.dgp.toronto.edu/~mac/e-stuff/point_in_polygon.py (more copyright information in function description in comment block). The geofence operates in UTM and converts all points to UTM. The test point must be converted to UTM before testing.
 
+# WebInterface.py
+The WebInterface is responsible of retrieving abort signals given in the GUI.
+
+TODO: FINISH IT!!!!
+
 # OnboardControl.py
 The OnboardControl is the central element which receives all signals and takes actions when required. The signals are received using methods, provided to other modules, which updates attributes of the OnboardControl class with appropriate locking. Gsm commands are received through the gsm_command_queue. 
 
