@@ -85,8 +85,11 @@ The OnboardControl is only active when the drone is not in `MANUAL` mode to ensu
 
 # Requirements
 The following requirements may be installed with pip install - it may require sudo.
-* pika
-* utm 
-* dronekit
-* pymavlink
-* requests
+* pika=0.11.0
+* utm=0.4.2
+* dronekit=2.9.1
+* pymavlink=2.2.5
+* requests=2.18.4
+* threading
+* time
+* logging
