@@ -89,3 +89,4 @@ The following requirements may be installed with pip install - it may require su
 * utm 
 * dronekit
 * pymavlink
+* requests
