@@ -103,7 +103,7 @@ URL: https://www.techgen.dk/AED/admin/set_drone_preflight.php
 
 Type: POST request
 
-Description: Updates the relevant field from the pre-flight check of the specified UAV
+Description: Updates the relevant field from the pre-flight check of the specified UAV; note that the GCS location is set to the current location of the drone.
 
 POST variables:
 * **drone_id**: ID of an UAV in the system
