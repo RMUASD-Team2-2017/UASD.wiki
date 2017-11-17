@@ -51,16 +51,6 @@ differentiate from the single flash used by private planes etc. and the double f
 
 The arm numbering is as follows (top view):
 
----_front_---
-
----3---5---
-
---2-----1--
-
----6---4---
-
----_back_---
-
 _[Illustration](https://oscarliang.com/ctt/uploads/2013/10/hexacopter1.jpg)_
 
 ![Hexa X motor configuration](https://oscarliang.com/ctt/uploads/2013/10/hexacopter1.jpg)
