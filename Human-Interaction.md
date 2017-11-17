@@ -1,0 +1,52 @@
+# Visual and Auditory feedback
+## Rescue Flash
+The rescue flash is used for the blue LED in the middle of the drone. The flashing is made to flash 2 times 2 rapid flashes per second to mimic an ambulance. 
+_The flashing sequence is estimated from [YouTube: Ambulance Danmark](https://www.youtube.com/results?search_query=ambulance+danmark)_
+
+## Rescue Rotation Light
+The rescue rotation light is used to mimic a rotating beacon seen on older emergency vehicles. The rotating effect is achieved by illuminating the LEDs mounted on the arm of the drone in a specific pattern. The code offers 3 rotating effects.
+
+## Flight Indicators
+The flight indicators follow the normal navigation light for aviation with the exception of not having a white LED in the front. The drone arms are therefore illuminated as follows.
+ - Arm 2 and 3: Red with white flashes 
+ - Arm 5 and 1: Green with white flashes 
+ - Arm 4 and 6: Constant white
+
+The white flashes are a sequence of 3 rapid white once every 2 seconds. 3 rapid flashes have been chosen in order to be distinguishable from Airbus which uses 2 rapid flashes and other aviation which uses a single; note that the flash pattern has been obtained from [aviation.stackexchange.com](https://aviation.stackexchange.com/questions/9722/do-lights-on-aircraft-flash-in-a-specific-pattern).
+
+
+differentiate from the single flash used by private planes etc. and the double flash used by 
+
+The arm numbering is as follows (top view):
+
+---_front_---
+
+---3---5---
+
+--2-----1--
+
+---6---4---
+
+---_back_---
+
+_[Illustration](https://oscarliang.com/ctt/uploads/2013/10/hexacopter1.jpg)_
+
+## Siren
+The siren is an audible siren intended to warn the people nearby of the deployment of the drone.
+
+## Drone Safe Indication
+The drone safe indication is obtained by turning off all other visual and auditory feedback and making all the RGB LEDs green with a slow fading behaviour. The drone safe indication SHOULD ONLY be enabled when the drone is disarmed!
+
+## Control
+The following control interface has been implemented. It is a simple 3-bit binary value transmitted over 3 parallel lanes resulting in a number (range: 0 to 7).
+
+| bit 2 	| bit 1 	| bit 0 	| decimal 	| Rescue Flash 	| Rescue Rotation Light 	| Flight Indicators 	| Siren    	| Drone Safe Indication 	|
+|-------	|-------	|-------	|---------	|--------------	|-----------------	|-------------------	|----------	|-----------------------	|
+| 0     	| 0     	| 0     	| 0       	| disabled     	| disabled        	| disabled          	| disabled 	| disabled              	|
+| 0     	| 0     	| 1     	| 1       	| enabled      	| enabled         	| disabled          	| disabled 	| disabled              	|
+| 0     	| 1     	| 0     	| 2       	| disabled     	| disabled        	| enabled           	| disabled 	| disabled              	|
+| 0     	| 1     	| 1     	| 3       	| enabled      	| enabled         	| enabled           	| disabled 	| disabled              	|
+| 1     	| 0     	| 0     	| 4       	| disabled     	| disabled        	| disabled          	| enabled  	| disabled              	|
+| 1     	| 0     	| 1     	| 5       	| enabled      	| enabled         	| disabled          	| enabled  	| disabled              	|
+| 1     	| 1     	| 0     	| 6       	| enabled      	| enabled         	| enabled           	| enabled  	| disabled              	|
+| 1     	| 1     	| 1     	| 7       	| disabled     	| disabled        	| disabled          	| disabled 	| enabled               	|
