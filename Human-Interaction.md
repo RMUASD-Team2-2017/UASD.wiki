@@ -1,4 +1,6 @@
 # Visual and Auditory feedback
+The visual and autitory feedback is controlled using an Arduino Nano V3.
+
 ## Rescue Flash
 The rescue flash is used for the blue LED in the middle of the drone. The flashing is made to flash 2 times 2 rapid flashes per second to mimic an ambulance. 
 _The flashing sequence is estimated from [YouTube: Ambulance Danmark](https://www.youtube.com/results?search_query=ambulance+danmark)_
