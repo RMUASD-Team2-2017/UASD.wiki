@@ -50,6 +50,7 @@ The white flashes are a sequence of 3 rapid white once every 2 seconds. 3 rapid 
 differentiate from the single flash used by private planes etc. and the double flash used by 
 
 The arm numbering is as follows (top view):
+
 ![Hexa X motor configuration](https://oscarliang.com/ctt/uploads/2013/10/hexacopter1.jpg)
 
 ## Siren
