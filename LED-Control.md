@@ -15,3 +15,4 @@ Example of GPIO configuration
 would the GPIO-10 on Toradex Viola as an active pin and then its function would be determined after its direction (in/out) and value(0/1) were set.
 
 There is an example code in the Documents folder of the on-board computer.
+**PLEASE INCLUDE THE EXAMPLE CODE HERE AS WELL**
