@@ -63,6 +63,8 @@ The arm numbering is as follows (top view):
 
 _[Illustration](https://oscarliang.com/ctt/uploads/2013/10/hexacopter1.jpg)_
 
+![Hexa X motor configuration](https://oscarliang.com/ctt/uploads/2013/10/hexacopter1.jpg)
+
 ## Siren
 The siren is an audible siren intended to warn the people nearby of the deployment of the drone.
 
