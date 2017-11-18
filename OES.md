@@ -25,7 +25,7 @@ The provided functionality is:
 * Loiter: Use built in flight controller feature to stay at current location.
 * Resume mission: Set flight controller to mission mode. NOTE: THIS IS NOT TESTED BY BJARKI!
 
-Furthermore the position and mode is stored in a attributes accessible by the `get_position()` and `get_mode()` methods, and every heartbeat is signaled using a queue. The home position is also stored to get a zero height. It is store when the drone is in manual mode, no position has yet been stored (`self.home_position is None`) and at least 3D gps fix is obtained (`self.gps_0.fix_type > DroneHandler.GPS_FIX_TYPE_2D_FIX`) These actions requires use of decorator functions which obtains access the the class using a peculiar hack developed by group 1.
+Furthermore the position and mode is stored in a attributes accessible by the `get_position()` and `get_mode()` methods, and every heartbeat is signaled using a queue. The home position is also stored to get a zero height and obtainable through `get_home_position()`. It is stored when the drone is in manual mode, no position has yet been stored (`self.home_position is None`) and at least 3D gps fix has been obtained (`self.gps_0.fix_type > DroneHandler.GPS_FIX_TYPE_2D_FIX`). These actions requires use of decorator functions which obtains access to the class using a peculiar hack developed by group 1.
  
 # GsmHandler.py
 The GsmHandler holds a GsmReceiver and a GsmTalker class. 
