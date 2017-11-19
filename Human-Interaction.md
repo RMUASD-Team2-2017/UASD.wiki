@@ -4,10 +4,13 @@ The visual and auditory feedback is controlled using an Arduino Nano V3.
 ## Pin configuration
 Refer to [Arduino Nano pin layout](http://www.pighixxx.com/test/wp-content/uploads/2014/11/nano.png) for visual reference. 
 
+![Arduino Nano pin layout](http://www.pighixxx.com/test/wp-content/uploads/2014/11/nano.png)
+
 Inputs:
  - D8 / PB0: control bit 0
  - D9 / PB1: control bit 1
  - D10 / PB2: control bit 2
+ - D11 / PB3: control bit 2
 
 Outputs:
  - D5 / PD5: Programmable LED control
@@ -17,16 +20,18 @@ Outputs:
 ## Control scheme
 The following control interface has been implemented. It is a simple 3-bit binary value transmitted over 3 parallel lanes resulting in a number (range: 0 to 7).
 
-| bit 2 	| bit 1 	| bit 0 	| decimal 	| Rescue Flash 	| Rescue Rotation Light 	| Flight Indicators 	| Siren    	| Drone Safe Indication 	|
-|-------	|-------	|-------	|---------	|--------------	|-----------------	|-------------------	|----------	|-----------------------	|
-| 0     	| 0     	| 0     	| 0       	| disabled     	| disabled        	| disabled          	| disabled 	| disabled              	|
-| 0     	| 0     	| 1     	| 1       	| enabled      	| enabled         	| disabled          	| disabled 	| disabled              	|
-| 0     	| 1     	| 0     	| 2       	| disabled     	| disabled        	| enabled           	| disabled 	| disabled              	|
-| 0     	| 1     	| 1     	| 3       	| enabled      	| enabled         	| enabled           	| disabled 	| disabled              	|
-| 1     	| 0     	| 0     	| 4       	| disabled     	| disabled        	| disabled          	| enabled  	| disabled              	|
-| 1     	| 0     	| 1     	| 5       	| enabled      	| enabled         	| disabled          	| enabled  	| disabled              	|
-| 1     	| 1     	| 0     	| 6       	| enabled      	| enabled         	| enabled           	| enabled  	| disabled              	|
-| 1     	| 1     	| 1     	| 7       	| disabled     	| disabled        	| disabled          	| disabled 	| enabled               	|
+| bit 3 | bit 2 | bit 1 | bit 0 | decimal | Rescue Flash | Rescue Rotation | Flight Indicators | Siren    | Drone Safe Indication | Landing Light |
+|-------|-------|-------|-------|---------|--------------|-----------------|-------------------|----------|-----------------------|---------------|
+| 0     | 0     | 0     | 0     | 0       | disabled     | disabled        | disabled          | disabled | disabled              | disabled      |
+| 0     | 0     | 0     | 1     | 1       | enabled      | enabled         | disabled          | disabled | disabled              | disabled      |
+| 0     | 0     | 1     | 0     | 2       | disabled     | disabled        | enabled           | disabled | disabled              | disabled      |
+| 0     | 0     | 1     | 1     | 3       | enabled      | enabled         | enabled           | disabled | disabled              | disabled      |
+| 0     | 1     | 0     | 0     | 4       | disabled     | disabled        | disabled          | enabled  | disabled              | disabled      |
+| 0     | 1     | 0     | 1     | 5       | enabled      | enabled         | disabled          | enabled  | disabled              | disabled      |
+| 0     | 1     | 1     | 0     | 6       | enabled      | enabled         | enabled           | enabled  | disabled              | disabled      |
+| 0     | 1     | 1     | 1     | 7       | disabled     | disabled        | disabled          | disabled | enabled               | disabled      |
+| 1     | 0     | 0     | 0     | 8       | disabled     | disabled        | disabled          | disabled | disabled              | enabled       |
+| 1     | 0     | 0     | 1     | 9       | disabled     | disabled        | disabled          | enabled  | disabled              | enabled       |
 
 # Visual and Auditory feedback
 Several feedback mechanisms have been implemented and these are described below.
