@@ -4,7 +4,7 @@ The GSM module was setup according to the documentation on [Team 1 wiki](https:/
 
 ## Connection
 
-The connection settings are in /etc/ppp spesificaly in /etc/ppp/peers. The connection can be started by using  
+The connection settings are in /etc/ppp spesificaly in `/etc/ppp/peers/provider`. The connection can be started by using  
 `pon mobile-noauth`. Then it can be exited using `poff -a`.
 
 #### Note  
