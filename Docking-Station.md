@@ -19,14 +19,14 @@ On the drone there is mounted connectors, which fit into the pillars "v"-connect
 
 The drawings for the laser-cut pieces can be found in dropbox under the CAD folder.
 
-**Setup Raspberry Pi 3**
+**Setup software on a new Raspberry Pi 3**
 
 Download a image with Ubuntu and preinstalled ROS from: http://www.german-robot.com/2016/05/26/raspberry-pi-sd-card-image/ 
 
-Install the image on the memory card by using the following command (IMPORTANT. please remember that /dev/mmcblk0 should refer to the memory card):
+Install the image on the memory card by using the following command (IMPORTANT! please remember that /dev/mmcblk0 should refer to the memory card):
 `sudo dd bs=4M if=2017-03\ Ubuntu\ Mate\ 16.04\ +\ ROS\ Kinetic.img of=/dev/mmcblk0 status=progress`
 
-Setup static ip-address by inserting the following lines into /etc/network/interfaces
+Setup a static ip-address on the PI by inserting the following lines into /etc/network/interfaces
 ```
 auto enxb827eb9775f2
 iface enxb827eb9775f2 inet static
@@ -51,7 +51,23 @@ cd /home/pi/catkin_ws/src
 git clone https://github.com/RMUASD-Team2-2017/UASD.git
 git checkout raspberry_pi
 ```
-Launch ROS-nodes automatically when the Raspberry Pi is powered on:
+Launch ROS-nodes automatically when the Raspberry Pi is powered on as follows.
+First create a service file: /etc/systemd/system/docking_station.service with the content from below.
+Then enable the service by `sudo systemctl enable docking_station.service`
+```
+[Unit]
+Description=Launch docking-station-node service
 
-/etc/systemd/system/docking_station.service
-sudo systemctl enable docking_station.service
+[Service]
+Type=simple
+ExecStart=/home/pi/catkin_ws/src/UASD/scripts/start_docking_station.sh  
+Restart=always
+RestartSec=5
+WorkingDirectory=/home/pi/catkin_ws/src/UASD/
+User=root
+Group=root
+
+[Install]
+WantedBy=multi-user.target
+```
+Everything should now be up and running, and the raspberry pi is ready to use.
