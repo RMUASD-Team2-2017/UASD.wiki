@@ -1,13 +1,20 @@
-A dummy node for the docking station have been implemented.
+A node for the docking station have been implemented.
 The node provides a service for opening the docking station and a topic from which its possible to get the temperature and humidity. 
 
-**How to use**
-
+**Using the docking station node**
 To open the docking station call the service: /docking_station/openDock.
 The service will respond with a true or false, right now it is hardcoded as a true.
 
 Subscribe to the topic: /docking_station/dock_data in order to get the temperature and humidity. 
 The message received is a custom made message: "dockData.msg", which contains two floats with the temperature and humidity. The docking station data is published every 1sec, and is currently consisting of hard-coded values.
+
+**Using the docking station node from the RPI**
+A docking station node have been made for the raspberry pi, which provides the actual temperature and humidity.
+To use this node instead of the dummy node do the following.
+Connect the PI and the computer with a ethernet cable and power on the PI.
+Run the script: `"dropbox-folder"/UASD_share/Scripts/RaspberryPi.sh` to setup a static ip on the computer.
+You can now start a roscore and run the other nodes on the computer as usual. The docking station node on the raspberry pi will automatically connect when a ros master is present.
+
 
 **Hardware**
 
