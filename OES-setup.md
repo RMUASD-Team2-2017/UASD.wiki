@@ -10,4 +10,12 @@ SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6015", ATTRS{seria
 # External Gps
 Path: /dev/ttyGPS
 The path is ensured in the file /etc/udev/rules.d/99-gps.rules with content:
-`SUBSYSTEM=="tty", ATTRS{idVendor}=="1546", ATTRS{idProduct}=="01a6", SYMLINK+="ttyGPS"`
+```
+SUBSYSTEM=="tty", ATTRS{idVendor}=="1546", ATTRS{idProduct}=="01a6", SYMLINK+="ttyGPS"
+```
+
+# Pixhawk dronekit connetion:
+Path: /dev/ttyLP1
+
+# Sniff to drone
+Path: /dev/ttyLP2
