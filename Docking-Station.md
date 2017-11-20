@@ -19,5 +19,9 @@ On the drone there is mounted connectors, which fit into the pillars "v"-connect
 
 The drawings for the laser-cut pieces can be found in dropbox under the CAD folder.
 
+**Raspberry Pi 3**
+/etc/systemd/system/docking_station.service
+sudo systemctl enable docking_station.service
+
 
 
