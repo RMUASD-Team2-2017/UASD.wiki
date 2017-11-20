@@ -50,6 +50,8 @@ Clone our UASD repository and checkout the "raspberry_pi" branch as follows:
 cd /home/pi/catkin_ws/src
 git clone https://github.com/RMUASD-Team2-2017/UASD.git
 git checkout raspberry_pi
+cd ..
+catkin_make
 ```
 Launch ROS-nodes automatically when the Raspberry Pi is powered on as follows.
 First create a service file: /etc/systemd/system/docking_station.service with the content from below.
