@@ -29,6 +29,7 @@ UASD Wiki
 - [[Pixhawk]]
 - [[Interfaces]]
 - [[OES]]
+- [[OES setup and paths]]
 - [[Toradex Colibri VF61]]
    + [[GPIOs]]
    + [[Communication_with_Pixhawk]]
