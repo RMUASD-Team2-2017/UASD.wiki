@@ -18,7 +18,7 @@ To use this node instead of the dummy node do the following.
 * You can now start a roscore and run the other nodes on the computer as usual. The docking station node on the raspberry pi will automatically connect when a ros master is present.
 
 
-**Hardware**
+**Docking station hardware**
 
 In order to keep the drone battery fully charged a charging platform have been build.
 The initial thoughts of the charging platform was to use magnetic connectors which would then automatically be disconnected when the drone took of. But instead of the magnetic connectors it was decided to make another design which is described below.
