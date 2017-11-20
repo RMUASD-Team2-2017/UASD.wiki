@@ -3,7 +3,7 @@ The OES requires the details specified below to run. The udev rules are copied f
 # Gsm modem
 Path: /dev/ttyGSM
 The path is ensured in the file /etc/udev/rules.d/99-gsm.rules with content:
-````SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6015", ATTRS{serial}=="DJ00GXC1", SYMLINK+="ttyGSM"```
+```SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6015", ATTRS{serial}=="DJ00GXC1", SYMLINK+="ttyGSM"```
 
 # External Gps
 Path: /dev/ttyGPS
