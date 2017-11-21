@@ -27,20 +27,12 @@ nmcli con show
 The diode on a Huawei E3372 should be **cyan** when a 4G connection is obtained.
 Other colors:
 
-Blinking green twice every 2 sec: The LTE E8372 is powered on.
-
-Blinking green once every 0.2 sec: The software of the LTE E8372 is being upgraded.
-
-Blinking green once every 2 sec: The LTE E8372 is registered with a 2G network.
-
-Steady green: The LTE modem is connected to a 2G network.
-
-Blinking blue once every 2 sec: The LTE modem is registered with a 3G network.
-
-Steady blue: The LTE modem is connected to a 3G network.
-
-Blinking cyan once every 2 sec: The LTE modem is registered with a LTE network.
-
-Steady cyan: The LTE modem is connected to a 4G/LTE network.
-
-Off: The LTE modem has been removed.
+* Blinking green twice every 2 sec: The LTE E8372 is powered on.
+* Blinking green once every 0.2 sec: The software of the LTE E8372 is being upgraded.
+* Blinking green once every 2 sec: The LTE E8372 is registered with a 2G network.
+* Steady green: The LTE modem is connected to a 2G network.
+* Blinking blue once every 2 sec: The LTE modem is registered with a 3G network.
+* Steady blue: The LTE modem is connected to a 3G network.
+* Blinking cyan once every 2 sec: The LTE modem is registered with a LTE network.
+* Steady cyan: The LTE modem is connected to a 4G/LTE network.
+* Off: The LTE modem has been removed.
