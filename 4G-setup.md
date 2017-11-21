@@ -11,6 +11,7 @@ Connect the modem and boot the Rpi. Status information should appear in the Mode
 `sudo service ModemManager status`
 
 A gsm connection should also show up in:
+
 `mmcli dev`
 
 If the modem is recognized the setup can be continued with the command line interface:
