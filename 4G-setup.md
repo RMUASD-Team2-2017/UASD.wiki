@@ -6,7 +6,7 @@ sudo apt-get install network-manager
 ```
 
 # 4G setup
-Connect the modem and boot the Rpi. Status information should appear in the ModemManager service status:
+Connect the modem and boot the RPi. Status information should appear in the ModemManager service status:
 
 `sudo service ModemManager status`
 
