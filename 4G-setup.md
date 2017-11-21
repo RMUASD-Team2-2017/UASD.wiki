@@ -30,13 +30,33 @@ nmcli con show
 
 NOTE: These settings apply to a TDC sim-card.
 
+# Configure routing
+The default routing uses the eth0, at least when it is connected to a gateway (when the pi is controlled through eth0). To access the internet the default route needs to be changed. Create the file `/etc/network/if-up.d` and add the following content:
+```
+#!/bin/bash
+if [ "$IFACE" = ppp0 ]; then
+    4G_GATEWAY=$(ifconfig | grep 'P-t-P' | cut -d: -f3 | awk '{print $1}')
+    sudo route add -net default gw $4G_GATEWAY netmask 0.0.0.0 dev ppp0 metric 1 # Make a rule with low metric
+    sudo route del -net default gw 192.168.3.1 # Delete the eth0 rule
+    sudo route del -net default gw $4G_GATEWAY netmask 0.0.0.0 dev ppp0 metric 1024 # Delete the auto generated rule
+fi
+```
+
+Make the file executable and reboot
+```
+sudo chmod +x ppp0gateway
+sudo reboot
+```
+
+Wait for the cyan light to be constant before accessing via ssh. Otherwise the if-up script does not seem to work correctly.
+
 # Color codes
 The diode on a Huawei E3372 should be **cyan** when a 4G connection is obtained.
 Other colors:
 
-* Blinking green twice every 2 sec: The LTE E8372 is powered on.
-* Blinking green once every 0.2 sec: The software of the LTE E8372 is being upgraded.
-* Blinking green once every 2 sec: The LTE E8372 is registered with a 2G network.
+* Blinking green twice every 2 sec: The LTE modem is powered on.
+* Blinking green once every 0.2 sec: The software of the LTE modem is being upgraded.
+* Blinking green once every 2 sec: The LTE modem is registered with a 2G network.
 * Steady green: The LTE modem is connected to a 2G network.
 * Blinking blue once every 2 sec: The LTE modem is registered with a 3G network.
 * Steady blue: The LTE modem is connected to a 3G network.
