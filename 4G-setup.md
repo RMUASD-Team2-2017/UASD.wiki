@@ -7,10 +7,11 @@ sudo apt-get install network-manager
 
 # 4G setup
 Connect the modem and boot the Rpi. Status information should appear in the ModemManager service status:
+
 `sudo service ModemManager status`
 
 A gsm connection should also show up in:
-    mmcli dev
+`mmcli dev`
 
 If the modem is recognized the setup can be continued with the command line interface:
 ```
