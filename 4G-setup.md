@@ -50,6 +50,8 @@ sudo reboot
 
 Wait for the cyan light to be constant before accessing via ssh. Otherwise the if-up script does not seem to work correctly.
 
+It should now be possible to ping using DNS, eg. google.com
+
 # Color codes
 The diode on a Huawei E3372 should be **cyan** when a 4G connection is obtained.
 Other colors:
