@@ -28,6 +28,8 @@ quit
 nmcli con show
 ```
 
+NOTE: These settings apply to a TDC sim-card.
+
 # Color codes
 The diode on a Huawei E3372 should be **cyan** when a 4G connection is obtained.
 Other colors:
