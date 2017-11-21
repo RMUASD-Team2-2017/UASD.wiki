@@ -36,6 +36,5 @@ UASD Wiki
    + [[LED Control]]
    + [[GSM module]]
 - [[Human Interaction]]
-
 - [[Raspberry Pi 3]]
    + [[4G setup]]
