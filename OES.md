@@ -2,6 +2,9 @@ The Onboard Embedded System is a python program consisting of a number of module
 
 Logging is handled using the logging module to output everything structured in one terminal. Print statements are avoided whenever possible. Any new modules should specify `logger = logging.getLogger(__name__)` right after the imports.
 
+# Configuration
+Configuration of connection string for devices, baudrates and the like are loaded from the file `config.ini` which should be placed in the same directory as `OES.py`.
+
 # OES.py
 This is the main script which runs all other modules. The dronekit may be run in this thread/scope, as it is not run in a seperate thread.
 
@@ -94,6 +97,7 @@ The following requirements may be installed with pip install - it may require su
 * math
 * json
 * os
+* ConfigParser
 
 ## Custom packages
 * pika=0.11.0
