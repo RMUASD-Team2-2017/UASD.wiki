@@ -20,7 +20,7 @@ Outputs:
 ## Schematic
 The following schematic has been made using EasyEDA.
 
-![Schematic; Imgur](https://i.imgur.com/4McI8Ok.png)
+![Schematic; Imgur](https://i.imgur.com/nAaUd9m.png)
 
 ### Board
 The following image shows the headers, along with the placement of the Arduino Nano and the MOSFETs, for reference.
