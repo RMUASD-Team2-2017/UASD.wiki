@@ -3,6 +3,7 @@ UASD Wiki
 
 - [[Home]]
 - [[Weather Data]]
+- [[Videos]]
 
 
 ### ROS
