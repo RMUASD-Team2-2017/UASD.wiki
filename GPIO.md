@@ -1,4 +1,4 @@
-A python class has been implemented to handle the interface to the pwm_cutter board and the human interaction LEDs.
+A python class has been implemented to handle the interface to the pwm_cutter board and the human interaction LEDs. The implementation is based on RPi.GPIO.
 
 It has the following functions to turn servo signals on and off:
 ```
