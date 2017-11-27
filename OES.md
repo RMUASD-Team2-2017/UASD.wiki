@@ -43,7 +43,7 @@ The provided functionality is:
 
 There are two implementations in dronekit and pymavlink respectively. Dronekit was the initial implementation but it failed to maintain link with the drone and was thus substituted by pymavlink. 
 
-A completion state of the mission is determined based on the mode of the drone and the current waypoint. The states are:
+A completion state of the mission is determined based on the mode of the drone and the current waypoint and available through `get_state()`. The states are:
 * Idle: Before the drone is armed.
 * Takeoff: The drone is ascending.
 * Enroute: The drone flies toward the destination.
