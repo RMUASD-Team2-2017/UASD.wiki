@@ -5,6 +5,19 @@ Logging is handled using the logging module to output everything structured in o
 # Configuration
 Configuration of connection strings for devices, baudrates and the like are loaded from the file `config.cfg` which should be placed in the same directory as `OES.py`.
 
+The format is:
+```
+[drone_connection]
+fc_connection_string: 127.0.0.1:14540
+fc_connection_baud: 921600
+sniff_connection: /dev/ttyUSB0
+sniff_baud: 57600
+gps_string: /dev/ttyACM0
+gps_baud: 9600
+geofence_file: /home/mathias/Dropbox/ROBTEK/9.-semester/RMUASD/UASD_share/geofence/geofence.txt
+pika_connection_string = amqp://wollgvkx:6NgqFYICcYPdN08nHpQMktCoNS2yf2Z7@lark.rmq.cloudamqp.com/wollgvkx
+```
+
 # OES.py
 This is the main script which runs all other modules. The dronekit may be run in this thread/scope, as it is not run in a seperate thread.
 
