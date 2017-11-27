@@ -39,9 +39,18 @@ The provided functionality is:
 * Return to launch: Use the built-in flight controller return to launch feature. Make sure it is configured properly.
 * Land at current location: Use the built-in flight controller land feature. Make sure it is configured properly.
 * Loiter: Use built in flight controller feature to stay at current location.
-* Resume mission: Set flight controller to mission mode. NOTE: THIS IS NOT TESTED BY BJARKI!
+* Resume mission: Set flight controller to mission mode.
 
-Furthermore the position and mode is stored in a attributes accessible by the `get_position()` and `get_mode()` methods, and every heartbeat is signaled using a queue. The home position is also stored to get a zero height and obtainable through `get_home_position()`. It is stored when the drone is in manual mode, no position has yet been stored (`self.home_position is None`) and at least 3D gps fix has been obtained (`self.gps_0.fix_type > DroneHandler.GPS_FIX_TYPE_2D_FIX`). These actions requires use of decorator functions which obtains access to the class using a peculiar hack developed by group 1.
+There are two implementations in dronekit and pymavlink respectively. Dronekit was the initial implementation but it failed to maintain link with the drone and was thus substituted by pymavlink. 
+
+A completion state of the mission is determined based on the mode of the drone and the current waypoint. The states are:
+* Idle: Before the drone is armed.
+* Takeoff: The drone is ascending.
+* Enroute: The drone flies toward the destination.
+* Landing: The drone is descending.
+* Landed: The drone is disarmed and safe to approach.
+
+Furthermore the position and mode is stored in a attributes accessible by the `get_position()` and `get_mode()` methods, and every heartbeat is signaled using a queue. The home position is also stored to get a zero height and obtainable through `get_home_position()`. It is stored when the drone is in manual mode, no position has yet been stored (`self.home_position is None`) and at least 3D gps fix has been obtained. In the dronekit based implementation some actions require use of decorator functions which obtains access to the class using a peculiar hack developed by group 1.
  
 # GsmHandler.py
 The GsmHandler holds a GsmReceiver and a GsmTalker class. 
