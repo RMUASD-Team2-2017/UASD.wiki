@@ -1,4 +1,11 @@
-###### 6.11.2017 Bjarki
+###### Updated 28.11.2017 by Bjarki
+
+To quickly start the simulation in three terminals(One for gazebo/mavros, one for gcs_control and one for remaining gcs nodes), use the shell script
+```
+UASD_share/Scripts/simulation_bjarki.sh
+```
+
+Old way below.
 
 If running in simulation, in two terminals, run the following two commands:
 ```
