@@ -20,12 +20,12 @@ Outputs:
 ## Schematic
 The following schematic has been made using EasyEDA.
 
-![Schematic; Imgur](https://i.imgur.com/nAaUd9m.png)
+![Schematic; Imgur](https://i.imgur.com/pqws9Xz.png)
 
 ### Board
 The following image shows the headers, along with the placement of the Arduino Nano and the MOSFETs, for reference.
 
-![Board layout; Imgur](https://i.imgur.com/r2SPccl.png)
+![Board layout; Imgur](https://i.imgur.com/804m7N8.png)
 
 ## Control scheme
 The following control interface has been implemented. It is a simple 3-bit binary value transmitted over 3 parallel lanes resulting in a number (range: 0 to 7).
