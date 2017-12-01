@@ -15,7 +15,7 @@ SUBSYSTEM=="tty", ATTRS{idVendor}=="1546", ATTRS{idProduct}=="01a6", SYMLINK+="t
 ```
 
 # Pixhawk dronekit connetion:
-Path: /dev/ttyLP1
+Path: /dev/serial0
 
 # Sniff to drone
-Path: /dev/ttyLP2
+Path: /dev/FC_SNIFF
