@@ -1,6 +1,8 @@
-###### Updated 28.11.2017 by Bjarki
+###### Updated 04.12.2017 by Bjarki
 
-To quickly start the simulation in three terminals(One for gazebo/mavros, one for gcs_control and one for remaining gcs nodes), use the shell script
+**As of 04.12.2017, The pre-flight node requires that the gsm_listener.py node (GCS) is receiving dummy data from the GsmHandler.py script (OES)**
+
+To quickly start the simulation in three terminals(One for gazebo/mavros, one for gcs_control and one for remaining gcs nodes), use the shell script (after correcting absolute paths)
 ```
 UASD_share/Scripts/simulation_bjarki.sh
 ```
