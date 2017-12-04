@@ -1,11 +1,27 @@
-# Network manager
+# Using the modem as a network interface
+The modem provided by SDU required no setup, as it out of the box appeared as a eth interface.
+
+It is thus only required to add a script to get the correct default gateway.
+
+## Configure routing
+The default routing uses the eth0, at least when it is connected to a gateway (when the pi is controlled through eth0). To access the internet the default route needs to be changed. Create the file `/etc/network/if-up.d` and add the following content:
+```
+#!/bin/bash
+if [ "$IFACE" = eth0 ] || [ "$IFACE" = eth1 ] ; then
+    sudo route del -net default gw 192.168.3.1 # Delete the eth0 rule
+fi
+```
+
+# Using network manager
+This setup worked out of the box with the modem lent from Lorenz Technology.
+## Network manager
 The 4G is setup using the command line interface for NetworkManager and ModemManager. None of these are standard and may be installed using:
 ```
 sudo apt-get install usb-modeswitch
 sudo apt-get install network-manager
 ```
 
-# 4G setup
+## 4G setup
 Connect the modem and boot the RPi. Status information should appear in the ModemManager service status:
 
 `sudo service ModemManager status`
@@ -30,7 +46,7 @@ nmcli con show
 
 NOTE: These settings apply to a TDC sim-card.
 
-# Configure routing
+## Configure routing
 The default routing uses the eth0, at least when it is connected to a gateway (when the pi is controlled through eth0). To access the internet the default route needs to be changed. Create the file `/etc/network/if-up.d` and add the following content:
 ```
 #!/bin/bash
