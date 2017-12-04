@@ -12,7 +12,7 @@ if [ "$IFACE" = eth0 ] || [ "$IFACE" = eth1 ] ; then
 fi
 ```
 
-This does not seem to work when the ethernet cable is hotplugged. A hotfix call the same delete command as above from .bashrc.
+This does not seem to work when the ethernet cable is hotplugged. A hotfix call the same delete command as above from `.bashrc`.
 
 # Using network manager
 This setup worked out of the box with the modem lent from Lorenz Technology.
