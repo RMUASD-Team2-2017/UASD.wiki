@@ -83,7 +83,7 @@ POST variables:
 * **request_id**: ID of the requester.
 
 The following will be returned:
-* **char or int**: JSON encoded char or int; (int)0 = no corresponding entry, "0" = normal, "1" = terminate, "2" = abort, "3" = land.
+* **char or int**: JSON encoded char or int; (int)0 = no corresponding entry, "0" = normal, "1" = terminate, "2" = abort, "3" = land, "4" = pause landing (mission is resumes when this API returns "0" again).
 
 # Get drone stop (terminate, abort, land)
 URL: https://www.techgen.dk/AED/admin/get_drone_stop.php
