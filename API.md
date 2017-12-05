@@ -246,6 +246,20 @@ GET variables:
 The following will be returned:
 * **redirect**: the script automatically redirects to the page specified
 
+# Disapprove request
+URL: https://www.techgen.dk/AED/admin/disapprove_request.php
+
+Type: GET request
+
+Description: Disapproved the request specified.
+
+GET variables:
+* **request_id**: ID of a request in the system
+* **page**: redirection page
+
+The following will be returned:
+* **redirect**: the script automatically redirects to the page specified
+
 # Reject request
 URL: https://www.techgen.dk/AED/admin/reject_request.php
 
