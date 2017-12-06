@@ -63,6 +63,8 @@ The topics may be changed using the `topic` argument.
 
 The queues are on purpose non-persistent as we don't want to receive old messages. And may be changed by making the queues durable and changing `delivery_mode` to 2.
 
+Both the talker and listener has been modified to support loss of connectivity.
+
 # ConnectionMonitor.py
 The ConnectionMonitor is responsible of monitoring the state of the communication lines. It is prepared to monitor gsm, sniffing mavlink to and from the drone, and the serial connection to telemetry port 2 of the flight controller. At the moment it only monitors gsm and sniffing from the ground, as the GCS is responsible of monitoring the connection from the drone, and serial connection is not expected to fail. The serial connection monitoring may be implemented as a simple override that reports master failure as the OES will not be able to control anything, if this is broken.
 
@@ -129,3 +131,4 @@ The following requirements may be installed with pip install - it may require su
 * requests=2.18.4
 * pynmea2=1.10.0
 * pyserial=3.4
+* shapely=1.6.2.post1
