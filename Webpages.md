@@ -12,3 +12,6 @@ This webpage shows the received AED requests in a color coded table based on the
 
 # [AED Request](https://www.techgen.dk/AED/admin/show_request.php)
 This webpage shows all the position information for a single request id along with a map showing the latest and best position. The request id is passed on using a GET request with the label 'id'; ex. https://www.techgen.dk/AED/admin/show_request.php?id=REQUESTID where REQUESTID is the request id.
+
+# [Database exception log](https://www.techgen.dk/AED/admin/db.log)
+This a per say not a real webpage but a log placed on the server and therefore viewable through a browser.
