@@ -5,7 +5,7 @@ URL: https://www.techgen.dk/AED/add_smartphone_request.php
 
 Type: POST request
 
-Description: Add an request entry to the database
+Description: Add a request entry to the database
 
 POST variables:
 * **lat**: Latitude (decimal degrees)
@@ -25,7 +25,7 @@ URL: https://www.techgen.dk/AED/admin/get_drone_data.php
 
 Type: POST request
 
-Description: Get the UAV information list or the specific information is a UAV is specified using the POST variable 'drone_id'.
+Description: Get the UAV information list or the specific information if an UAV is specified using the POST variable 'drone_id'.
 
 POST variables:
 * **drone_id**: ID of an UAV in the system
@@ -51,7 +51,7 @@ URL: https://www.techgen.dk/AED/admin/get_specific_request.php
 
 Type: POST request
 
-Description: Get the AED requests in the system for a single requester.
+Description: Get the AED request entries in the system for a single requester.
 
 POST variables:
 * **request_id**: ID of the requester.
@@ -64,7 +64,7 @@ URL: https://www.techgen.dk/AED/admin/get_specific_request_single.php
 
 Type: POST request
 
-Description: Get the best (latest best based on location accuracy )AED requests in the system for a single requester.
+Description: Get the best (latest best based on location accuracy) AED request entry in the system for a single requester.
 
 POST variables:
 * **request_id**: the unique request ID.
@@ -72,12 +72,12 @@ POST variables:
 The following will be returned:
 * **array**: JSON encoded array; if there are no requests 0 will be returned.
 
-# Get request stop (terminate, abort, land)
+# Get request stop
 URL: https://www.techgen.dk/AED/admin/get_request_stop.php
 
 Type: POST request
 
-Description: Get the stopped state of the specified request ID.
+Description: Get the stopped state (terminate, abort, land) of the specified request ID.
 
 POST variables:
 * **request_id**: ID of the requester.
@@ -85,12 +85,12 @@ POST variables:
 The following will be returned:
 * **char or int**: JSON encoded char or int; (int)0 = no corresponding entry, "0" = normal, "1" = terminate, "2" = abort, "3" = land, "4" = pause landing (mission is resumes when this API returns "0" again).
 
-# Get drone stop (terminate, abort, land)
+# Get drone stop
 URL: https://www.techgen.dk/AED/admin/get_drone_stop.php
 
 Type: POST request
 
-Description: Get the stopped state of the specified drone ID.
+Description: Get the stopped state (terminate, abort, land) of the specified drone ID.
 
 POST variables:
 * **drone_id**: ID of the drone.
@@ -103,7 +103,7 @@ URL: https://www.techgen.dk/AED/admin/set_drone_preflight.php
 
 Type: POST request
 
-Description: Updates the relevant field from the pre-flight check of the specified UAV; note that the GCS location is set to the current location of the drone.
+Description: Updates the relevant fields from the pre-flight check of the specified UAV; note that the GCS location is set to the current location of the drone.
 
 POST variables:
 * **drone_id**: ID of an UAV in the system
@@ -222,7 +222,7 @@ URL: https://www.techgen.dk/AED/admin/set_request_drone_eta.php
 
 Type: POST request
 
-Description: Updates the drone ID and ETA of the specified request.
+Description: Updates the drone ID and ETA of the specified request. NOTE: if ETA is not specified then it calculates based on straight line calculations.
 
 POST variables:
 * **request_id**: ID of a request in the system
@@ -237,7 +237,7 @@ URL: https://www.techgen.dk/AED/admin/approve_request.php
 
 Type: GET request
 
-Description: Approved the request specified.
+Description: Approve the request specified.
 
 GET variables:
 * **request_id**: ID of a request in the system
